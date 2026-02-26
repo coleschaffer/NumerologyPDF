@@ -1,0 +1,74 @@
+{
+  "1": {
+    "name": "The Individualist",
+    "traits": ["Pioneering", "Self-Reliant", "Determined"],
+    "description": "Expression Number 1 marks {firstName} as a born leader who thrives on originality. {firstName} possesses a fierce independence and an instinct to forge new paths rather than follow existing ones. Others naturally look to {firstName} for direction because {firstName} radiates confidence and decisiveness. {firstName}'s greatest strength is the courage to stand alone when conviction demands it. The challenge for {firstName} is learning that accepting help is not weakness — true leadership means empowering others, not carrying every burden solo.",
+    "journalPrompts": ["Where in your life are you leading out of habit rather than genuine passion?", "What bold idea have you been holding back because no one else supports it yet?", "How can you invite collaboration without surrendering your vision?"]
+  },
+  "2": {
+    "name": "The Mediator",
+    "traits": ["Diplomatic", "Perceptive", "Cooperative"],
+    "description": "Expression Number 2 gives {firstName} a rare talent for understanding both sides of any situation. {firstName} senses emotional undercurrents that others miss entirely, making {firstName} an exceptional peacemaker and trusted confidant. {firstName} builds bridges where others see walls, and {firstName}'s quiet influence often accomplishes more than any forceful demand could. The challenge for {firstName} is avoiding self-erasure — {firstName} gives so much energy to maintaining harmony that {firstName}'s own needs can go unspoken and unmet for far too long.",
+    "journalPrompts": ["When was the last time you voiced a strong opinion even though it risked conflict?", "What relationship in your life demands more balance between giving and receiving?", "How do you distinguish between genuine compromise and simply surrendering what you want?"]
+  },
+  "3": {
+    "name": "The Communicator",
+    "traits": ["Creative", "Expressive", "Magnetic"],
+    "description": "Expression Number 3 reveals a natural gift for communication. Words come easily to {firstName}, whether written, spoken, or expressed through creative mediums. {firstName} makes complex ideas feel simple and has an innate ability to lift the energy of any room. {firstName}'s challenge is follow-through; {firstName} starts more projects than {firstName} finishes because the creative spark excites {firstName} more than the grind of completion.",
+    "journalPrompts": ["What creative project have you abandoned that still calls to you?", "How do you express yourself most authentically — writing, speaking, or creating?", "When was the last time your words genuinely changed someone's perspective?"]
+  },
+  "4": {
+    "name": "The Pragmatist",
+    "traits": ["Methodical", "Reliable", "Disciplined"],
+    "description": "Expression Number 4 endows {firstName} with the rare ability to turn abstract ideas into concrete reality. {firstName} sees the steps others skip, the structural flaws others ignore, and the details that separate a dream from a finished product. People depend on {firstName} because {firstName} delivers — consistently and without drama. {firstName}'s dedication to quality is unmatched. The challenge for {firstName} is rigidity; {firstName} can become so attached to process and routine that spontaneity feels threatening rather than refreshing.",
+    "journalPrompts": ["What area of your life has become so structured that it has lost its joy?", "When did breaking your routine last lead to something genuinely good?", "How do you react when someone challenges the systems you have carefully built?"]
+  },
+  "5": {
+    "name": "The Dynamic",
+    "traits": ["Versatile", "Adventurous", "Progressive"],
+    "description": "Expression Number 5 fills {firstName} with an insatiable hunger for experience and variety. {firstName} learns through doing, traveling, tasting, and risking — not through textbooks or secondhand accounts. {firstName} adapts to change faster than almost anyone and thrives in environments that would overwhelm a less resilient spirit. {firstName}'s magnetism draws people who crave excitement and fresh perspective. The challenge for {firstName} is restlessness; {firstName} must learn that depth sometimes requires staying in one place long enough to break through the surface.",
+    "journalPrompts": ["What are you running toward right now — and what might you be running from?", "Which commitment in your life has rewarded you most for staying with it?", "How do you tell the difference between healthy adventure and avoidance of deeper work?"]
+  },
+  "6": {
+    "name": "The Nurturer",
+    "traits": ["Responsible", "Compassionate", "Harmonious"],
+    "description": "Expression Number 6 gives {firstName} a deep sense of duty toward family, community, and beauty in all its forms. {firstName} creates warmth wherever {firstName} goes and has an instinct for knowing exactly what others need to feel safe and valued. {firstName}'s home and relationships are sacred ground, and {firstName} pours extraordinary energy into maintaining them. The challenge for {firstName} is martyrdom — {firstName} can sacrifice so completely for others that {firstName} forgets that self-care is not selfish but essential to sustaining the love {firstName} gives.",
+    "journalPrompts": ["Whose approval are you still trying to earn, and what would change if you stopped?", "What would your life look like if you nurtured yourself as generously as you nurture others?", "When has your desire to help someone actually prevented them from growing on their own?"]
+  },
+  "7": {
+    "name": "The Analyst",
+    "traits": ["Intellectual", "Introspective", "Perceptive"],
+    "description": "Expression Number 7 gives {firstName} a mind that refuses to accept surface-level answers. {firstName} digs deeper than anyone expects, driven by a genuine need to understand how the world works beneath its appearances. {firstName} combines sharp intellect with a quiet spiritual awareness that surprises those who mistake {firstName}'s reserve for coldness. Solitude is not loneliness for {firstName} — it is where {firstName} does the most important thinking. The challenge for {firstName} is isolation; {firstName} must remember that some truths can only be discovered through connection with others.",
+    "journalPrompts": ["What question has been quietly consuming your thoughts that you have not shared with anyone?", "When did trusting your intuition over logic lead you to the right answer?", "How do you distinguish between productive solitude and emotional withdrawal?"]
+  },
+  "8": {
+    "name": "The Executive",
+    "traits": ["Ambitious", "Authoritative", "Strategic"],
+    "description": "Expression Number 8 grants {firstName} a powerful drive to achieve mastery in the material world. {firstName} understands power — how to earn it, wield it, and sustain it — in a way that feels almost instinctive. {firstName} sees opportunity where others see obstacles and has the stamina to outwork and outstrategize the competition. People either admire or envy {firstName}'s relentless upward momentum. The challenge for {firstName} is balance; {firstName} must learn that true wealth includes health, love, and inner peace — not just financial achievement.",
+    "journalPrompts": ["What would success look like if money and status were completely removed from the equation?", "Who in your life has paid the highest price for your ambition?", "How do you handle situations where you hold power over someone who is vulnerable?"]
+  },
+  "9": {
+    "name": "The Idealist",
+    "traits": ["Humanitarian", "Generous", "Worldly"],
+    "description": "Expression Number 9 blesses {firstName} with a broad, compassionate view of the human experience. {firstName} feels the suffering and joy of others as though it were personal, which fuels a deep desire to leave the world better than {firstName} found it. {firstName}'s creativity and warmth attract people from all walks of life, and {firstName} gives freely — time, talent, and resources alike. The challenge for {firstName} is letting go; {firstName} holds onto past hurts and outdated identities longer than necessary, which blocks the very transformation {firstName} seeks to inspire in others.",
+    "journalPrompts": ["What old chapter of your life are you still rewriting in your mind instead of closing?", "How do you ensure your generosity comes from abundance rather than a need to be needed?", "What cause or mission feels like it was placed in your path for a reason?"]
+  },
+  "11": {
+    "name": "The Inspirer",
+    "traits": ["Visionary", "Intuitive", "Charismatic"],
+    "description": "Expression Number 11 is a master number that channels extraordinary intuitive power through {firstName}. {firstName} receives insights — flashes of knowing, creative downloads, a sense of what is coming — that go far beyond ordinary perception. {firstName}'s presence can electrify a room because people sense that {firstName} operates on a frequency most cannot reach. {firstName} is meant to be a spiritual messenger, translating higher truths into language others can absorb. The challenge for {firstName} is nervous tension; the intensity of this vibration can create anxiety and self-doubt if {firstName} resists the calling.",
+    "journalPrompts": ["What recurring intuitive nudge have you been dismissing as impractical or irrational?", "How do you ground yourself when the intensity of your inner world becomes overwhelming?", "When did you last share a vision or insight that you feared others would not understand?"]
+  },
+  "22": {
+    "name": "The Master Architect",
+    "traits": ["Visionary", "Pragmatic", "Influential"],
+    "description": "Expression Number 22 is the most powerful master number in numerology, and it gives {firstName} the extraordinary ability to manifest grand visions in tangible form. {firstName} does not just dream — {firstName} builds. Where others see impossibility, {firstName} sees blueprints. {firstName} combines the spiritual insight of the 11 with the disciplined execution of the 4, creating something rare: a practical visionary. {firstName}'s work is meant to impact communities, institutions, even nations. The challenge for {firstName} is the crushing weight of potential; {firstName} must act on this gift or risk a lifetime of frustration.",
+    "journalPrompts": ["What large-scale project lives in your imagination that you have been afraid to begin?", "How do you handle the gap between the enormity of your vision and your current reality?", "Who do you need to bring into your life to help you build what you cannot build alone?"]
+  },
+  "33": {
+    "name": "The Master Healer",
+    "traits": ["Compassionate", "Selfless", "Uplifting"],
+    "description": "Expression Number 33 is the rarest master number, and it marks {firstName} as a soul devoted to healing through love and teaching. {firstName} radiates a warmth that makes others feel safe enough to lower their defenses and begin their own healing. {firstName} leads not through authority but through example — showing what is possible when one lives with radical compassion. {firstName}'s very presence can transform the emotional atmosphere of a group. The challenge for {firstName} is immense: {firstName} must master personal suffering before becoming the guide others desperately need {firstName} to be.",
+    "journalPrompts": ["What personal wound have you transformed into wisdom that now helps others?", "How do you protect your own emotional well-being while holding space for so many people?", "What does selfless service look like in your life when no one is watching?"]
+  }
+}

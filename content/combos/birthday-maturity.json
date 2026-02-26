@@ -1,0 +1,434 @@
+{
+  "1-1": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your natural drive to start things becomes a lifelong calling to blaze entirely new trails. By midlife, you'll feel compelled to launch ventures no one has attempted, becoming a true original force in your field."
+  },
+  "1-2": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your bold independence gradually softens into diplomatic leadership. By your 40s, you'll discover that your greatest power lies not in going it alone but in uniting others behind a shared vision."
+  },
+  "1-3": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your natural leadership evolves into inspired self-expression. Over time, you'll channel your pioneering energy into artistic or communicative projects that captivate audiences and leave a joyful mark on the world."
+  },
+  "1-4": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your impulsive spark learns to construct lasting foundations. By midlife, your quick-start energy transforms into disciplined execution, and you'll build enduring structures from what once were fleeting ideas."
+  },
+  "1-5": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your independence intensifies into a mission of freedom for all. By your 40s, you'll champion change and adventure, inspiring others to break free from limitations alongside you."
+  },
+  "1-6": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your self-driven nature evolves toward heartfelt responsibility. Over time, you'll discover that your boldest act of leadership is caring deeply for family and community, becoming a pillar others depend on."
+  },
+  "1-7": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your action-oriented nature gradually deepens into contemplative wisdom. By midlife, you'll trade rushing forward for thoughtful analysis, becoming someone whose insights carry the weight of hard-won experience."
+  },
+  "1-8": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your pioneering instinct evolves into commanding executive power. By your 40s, you'll naturally rise to positions of significant influence, turning your early spark into an empire of achievement."
+  },
+  "1-9": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal ambition broadens into service for the greater good. Over time, you'll use your initiating power to champion causes far larger than yourself, becoming a selfless leader."
+  },
+  "1-11": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your bold drive merges with spiritual insight. By midlife, your actions will be guided by intuitive flashes and higher purpose, making you a visionary leader who inspires others on a soul level."
+  },
+  "1-22": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your quick-start energy matures into the capacity for monumental creation. By your 40s, you'll architect large-scale projects that transform communities, turning raw initiative into lasting legacy."
+  },
+  "1-33": {
+    "interaction": "Your Initiator birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your independent fire evolves into compassionate guidance. Over time, you'll become a beacon of selfless wisdom, channeling your pioneering spirit into uplifting and healing others on a grand scale."
+  },
+  "2-1": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your gentle, intuitive nature gradually develops a bold independent streak. By midlife, you'll surprise everyone—including yourself—by stepping confidently into leadership roles you once thought too daring."
+  },
+  "2-2": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your innate empathy deepens into masterful diplomacy. By your 40s, you'll become the person everyone turns to for resolution, weaving harmony into every relationship and group you touch."
+  },
+  "2-3": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your emotional depth finds a vibrant outlet in artistic expression. Over time, you'll transform your quiet observations into captivating creative works that move people on a deeply personal level."
+  },
+  "2-4": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your cooperative spirit learns to create tangible, lasting structures. By midlife, your patience and attentiveness become the perfect tools for constructing something solid and meaningful from the ground up."
+  },
+  "2-5": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your cautious nature gradually embraces exciting change. By your 40s, you'll balance your emotional awareness with a love of freedom, becoming adaptable and adventurous in ways that honor your sensitivity."
+  },
+  "2-6": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your empathic gifts blossom into devoted caretaking. Over time, you'll create warm, beautiful environments where loved ones thrive, and your gentle presence becomes the emotional anchor of your community."
+  },
+  "2-7": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your intuitive awareness deepens into profound inner knowing. By midlife, you'll cultivate a rich inner life, becoming a quietly powerful source of spiritual and intellectual wisdom for those around you."
+  },
+  "2-8": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your diplomatic instincts evolve into strategic power. By your 40s, you'll discover that your ability to read people and situations gives you a commanding edge in business and leadership."
+  },
+  "2-9": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal empathy expands into universal compassion. Over time, your gift for understanding individuals grows into a calling to serve humanity, making you a gentle force for global good."
+  },
+  "2-11": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your natural intuition amplifies into visionary perception. By midlife, you'll channel heightened spiritual awareness into inspiring others, becoming a luminous presence whose sensitivity is a profound gift."
+  },
+  "2-22": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your quiet cooperation evolves into grand-scale manifestation. By your 40s, you'll use your emotional intelligence to architect projects that serve thousands, building bridges between people and possibilities."
+  },
+  "2-33": {
+    "interaction": "Your Sensitive birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your empathic nature grows into a healing teaching presence. Over time, you'll guide others with such tenderness and wisdom that your life becomes a masterclass in compassionate leadership."
+  },
+  "3-1": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your creative spark ignites into trailblazing originality. By midlife, you'll stop entertaining others' visions and boldly launch your own, becoming a charismatic innovator who creates entirely new genres or movements."
+  },
+  "3-2": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your expressive gifts evolve toward harmonious collaboration. By your 40s, you'll use your charm and communication skills to bring people together, becoming a beloved mediator who makes unity feel effortless."
+  },
+  "3-3": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your artistic talents deepen and flourish over a lifetime. Over time, your playful self-expression matures into mastery, and your creative output becomes your most enduring and celebrated contribution to the world."
+  },
+  "3-4": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your scattered creative energy learns to focus into structured achievement. By midlife, you'll discipline your talents into a solid body of work, proving that imagination paired with persistence is unstoppable."
+  },
+  "3-5": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your love of expression meets an expanding desire for freedom. By your 40s, you'll embrace unconventional creative paths, becoming a dynamic communicator who refuses to be boxed in by anyone's expectations."
+  },
+  "3-6": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your joyful creativity evolves into heartfelt service. Over time, you'll channel your artistic gifts into beautifying homes, healing through art, and uplifting your community with warmth and creative generosity."
+  },
+  "3-7": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your playful surface gives way to profound depth. By midlife, you'll merge your communication gifts with deep research and reflection, becoming a brilliant storyteller whose words carry real philosophical weight."
+  },
+  "3-8": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your creative talents translate into significant influence and wealth. By your 40s, you'll leverage your charisma and communication skills to build a powerful platform that commands respect and resources."
+  },
+  "3-9": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal creativity broadens into artistic service. Over time, you'll use your expressive gifts to inspire and uplift on a grand scale, creating works that touch the hearts of many."
+  },
+  "3-11": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your creative expression becomes a channel for higher truth. By midlife, you'll produce inspired works that seem to come through you rather than from you, illuminating audiences with spiritual artistry."
+  },
+  "3-22": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your artistic vision expands into large-scale creative enterprises. By your 40s, you'll build institutions, studios, or platforms that amplify creative expression far beyond what any single artist could achieve alone."
+  },
+  "3-33": {
+    "interaction": "Your Entertainer birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your joyful expression matures into transformative teaching. Over time, your entertaining spirit becomes a vehicle for profound healing wisdom, and your creative gifts inspire others to discover their own light."
+  },
+  "4-1": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your methodical nature eventually births bold independence. By midlife, the careful foundations you've laid give you the confidence to strike out on your own, pioneering systems and structures nobody else envisioned."
+  },
+  "4-2": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your practical discipline softens into collaborative harmony. By your 40s, you'll use your organizational genius to create peaceful, efficient environments where teams work together seamlessly under your steady guidance."
+  },
+  "4-3": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your structured approach gradually opens to inspired expression. Over time, you'll discover that your disciplined work ethic is the perfect container for creative breakthroughs, producing art that is both beautiful and built to last."
+  },
+  "4-4": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your dedication to structure intensifies into monumental construction. By midlife, your tireless work ethic produces tangible, enduring achievements—buildings, businesses, or systems that stand as testaments to your unwavering commitment."
+  },
+  "4-5": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your rigid routines gradually loosen into flexible adventure. By your 40s, you'll learn that true security comes from adaptability, and you'll surprise yourself by embracing change and travel with newfound enthusiasm."
+  },
+  "4-6": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your practical nature evolves into devoted caregiving. Over time, you'll build a stable, beautiful home life and become the dependable heart of your family, providing structure and love in equal measure."
+  },
+  "4-7": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your practical mind deepens into scholarly wisdom. By midlife, you'll combine your love of order with penetrating analysis, becoming an expert whose knowledge is both thorough and profoundly insightful."
+  },
+  "4-8": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your disciplined work ethic propels you to commanding positions. By your 40s, your methodical approach and tireless effort will earn you executive power and material success that feels well-deserved."
+  },
+  "4-9": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your practical skills eventually serve a higher cause. Over time, you'll channel your organizational talents into meaningful charitable work, building systems that efficiently deliver compassion to those who need it most."
+  },
+  "4-11": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your grounded nature opens to spiritual vision. By midlife, you'll bridge the practical and the mystical, becoming someone who can take inspired downloads and manifest them into concrete, real-world form."
+  },
+  "4-22": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your natural discipline scales up to world-changing construction. By your 40s, you'll feel called to architect massive projects—institutions, infrastructures, or legacies—that serve humanity for generations to come."
+  },
+  "4-33": {
+    "interaction": "Your Planner birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your structured reliability transforms into selfless teaching mastery. Over time, your methodical nature becomes the foundation for guiding others with patience and wisdom that heals as deeply as it instructs."
+  },
+  "5-1": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your adventurous spirit sharpens into focused trailblazing. By midlife, your love of change and variety crystallizes into a clear mission to pioneer something entirely new, backed by a lifetime of diverse experiences."
+  },
+  "5-2": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your restless energy gradually settles into diplomatic grace. By your 40s, you'll use your worldly experience and adaptability to mediate between opposing forces with effortless charm and genuine understanding."
+  },
+  "5-3": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your love of experience fuels a rich creative life. Over time, your adventures become the raw material for compelling stories, art, and performances that captivate audiences hungry for authentic, lived expression."
+  },
+  "5-4": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your freewheeling nature gradually embraces productive structure. By midlife, you'll channel your vast experience into building something solid, proving that the most interesting foundations are laid by those who've explored the world first."
+  },
+  "5-5": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your passion for freedom only intensifies with time. By your 40s, you'll become a powerful agent of change, helping others break free from outdated constraints while living a life of exhilarating personal liberty."
+  },
+  "5-6": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your adventurous heart eventually finds home in devoted service. Over time, you'll discover that your deepest fulfillment comes from creating a loving, stable environment enriched by all the wisdom your travels have gathered."
+  },
+  "5-7": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your external adventures turn inward toward deep contemplation. By midlife, your wide-ranging experiences become the fuel for profound philosophical insight, making you a seeker whose wisdom comes from truly living life."
+  },
+  "5-8": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your dynamic energy consolidates into executive power. By your 40s, your ability to adapt and pivot becomes your greatest business asset, and you'll rise to authority in industries built on innovation and change."
+  },
+  "5-9": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal freedom quest expands into global service. Over time, you'll use your love of diversity and change to champion universal causes, becoming a worldly activist whose compassion knows no borders."
+  },
+  "5-11": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your sensory adventures evolve into spiritual awakening. By midlife, you'll channel your restless curiosity into higher understanding, becoming an inspired messenger who translates transcendent experiences into accessible wisdom for all."
+  },
+  "5-22": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your love of freedom transforms into large-scale progressive construction. By your 40s, you'll build platforms, organizations, or movements that liberate people on a massive scale through innovative structural change."
+  },
+  "5-33": {
+    "interaction": "Your Catalyst birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your diverse experiences become the curriculum for transformative teaching. Over time, you'll guide others toward liberation with the compassion and authority of someone who has truly lived every lesson they share."
+  },
+  "6-1": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your nurturing instincts evolve into independent initiative. By midlife, you'll step beyond caretaking to launch your own ventures, discovering that your greatest service comes from courageously leading, not just supporting."
+  },
+  "6-2": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your love of harmony deepens into masterful mediation. By your 40s, you'll be the indispensable peacekeeper in every circle, weaving relationships and resolving conflicts with an almost effortless grace born of deep caring."
+  },
+  "6-3": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your aesthetic sense blossoms into full artistic expression. Over time, your eye for beauty and balance becomes a creative force, producing works that bring joy, comfort, and inspiration to everyone they reach."
+  },
+  "6-4": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your devotion to home and family becomes your life's great construction project. By midlife, you'll build something lasting—a home, a business, a community—rooted in love and maintained with tireless practical dedication."
+  },
+  "6-5": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your responsible nature gradually embraces personal freedom. By your 40s, you'll learn to balance your devotion to others with your own need for adventure, creating a life that is both nurturing and excitingly free."
+  },
+  "6-6": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your caregiving gifts deepen into a profound life purpose. Over time, your home becomes a sanctuary, your community relies on your wisdom, and your capacity to love and serve reaches extraordinary depths."
+  },
+  "6-7": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your outward devotion turns inward toward spiritual understanding. By midlife, you'll balance your desire to nurture others with a rich contemplative life, becoming a wise counselor whose advice heals on multiple levels."
+  },
+  "6-8": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your sense of responsibility grows into powerful leadership. By your 40s, you'll command respect in business and community alike, wielding authority with a warm, fair hand that everyone trusts and follows willingly."
+  },
+  "6-9": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal caregiving expands into universal compassion. Over time, your love for family broadens to embrace all of humanity, and you'll become a generous force for healing on a global scale."
+  },
+  "6-11": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your nurturing heart opens to divine inspiration. By midlife, you'll channel spiritual light into your caregiving, becoming an intuitively guided healer whose love transforms not just individuals but entire communities."
+  },
+  "6-22": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your domestic devotion scales up into grand institutional care. By your 40s, you'll build organizations, shelters, or systems that provide nurturing and stability to thousands, not just your immediate circle."
+  },
+  "6-33": {
+    "interaction": "Your Harmonizer birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your loving nature evolves into the highest form of spiritual guidance. Over time, you'll become a radiant teacher-healer whose compassion and wisdom uplift everyone fortunate enough to enter your presence."
+  },
+  "7-1": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your deep thinking evolves into bold independent action. By midlife, you'll emerge from contemplation to pioneer groundbreaking ideas, becoming an intellectual trailblazer who turns private insights into public innovations."
+  },
+  "7-2": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your introspective nature softens into cooperative partnership. By your 40s, you'll discover that your analytical gifts are most powerful when shared diplomatically, becoming a thoughtful mediator who brings depth to every dialogue."
+  },
+  "7-3": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your inner world finds vibrant outward expression. Over time, your solitary reflections transform into compelling creative works—writing, music, or art—that share your profound observations with a world hungry for meaning."
+  },
+  "7-4": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your theoretical knowledge becomes practical mastery. By midlife, you'll construct tangible systems from your deep research, becoming an expert whose meticulous thinking produces real, lasting structures others can rely on."
+  },
+  "7-5": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your studious nature opens to adventurous exploration. By your 40s, you'll pair your love of knowledge with a restless desire for experience, becoming a free-spirited intellectual who learns by living boldly."
+  },
+  "7-6": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your solitary wisdom evolves into warm, devoted caregiving. Over time, you'll learn that your greatest insights come alive when shared within a loving home, and your analytical mind becomes a source of family guidance."
+  },
+  "7-7": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your quest for truth deepens into extraordinary wisdom. By midlife, your lifelong devotion to inner knowledge reaches mastery, making you a revered thinker whose understanding of life's mysteries is unmatched in your circle."
+  },
+  "7-8": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your analytical brilliance translates into strategic power. By your 40s, your deep understanding of systems and patterns gives you a commanding edge in business, finance, or any arena requiring sharp, decisive leadership."
+  },
+  "7-9": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal search for truth broadens into service for all. Over time, your intellectual gifts become tools for compassion, and you'll dedicate your wisdom to solving problems that affect humanity at large."
+  },
+  "7-11": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your analytical mind merges with spiritual vision. By midlife, you'll transcend mere intellect to access intuitive knowing, becoming a mystic-scholar whose insights illuminate hidden truths for seekers everywhere."
+  },
+  "7-22": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your deep knowledge fuels world-changing construction. By your 40s, you'll apply your research and wisdom to building institutions or systems of lasting significance, turning theory into transformative infrastructure."
+  },
+  "7-33": {
+    "interaction": "Your Philosopher birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your solitary search culminates in selfless spiritual teaching. Over time, your profound understanding becomes a gift you share generously, guiding others toward enlightenment with the authority of a true sage-healer."
+  },
+  "8-1": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your natural authority sharpens into independent innovation. By midlife, you'll break away from established hierarchies to create your own empire, pioneering new industries or ventures with unstoppable executive force."
+  },
+  "8-2": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your commanding presence softens into diplomatic influence. By your 40s, you'll discover that true power lies in partnership and negotiation, becoming an executive who achieves the most through collaboration and tact."
+  },
+  "8-3": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your business acumen meets artistic expression. Over time, you'll channel your drive for success into creative industries, building platforms that celebrate and profit from imagination, entertainment, and beauty."
+  },
+  "8-4": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your ambition finds its ultimate expression in enduring construction. By midlife, your relentless drive produces tangible monuments to your effort—businesses, properties, or legacies that stand as proof of disciplined power."
+  },
+  "8-5": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your controlled authority loosens into dynamic adaptability. By your 40s, you'll leverage your executive skills in fast-changing environments, becoming a powerful innovator who thrives on disruption and leads through transformation."
+  },
+  "8-6": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your drive for material success evolves into generous provision. Over time, you'll use your wealth and influence to create beautiful, secure environments for those you love, becoming a provider of extraordinary abundance."
+  },
+  "8-7": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your material ambition deepens into strategic wisdom. By midlife, you'll pair your executive power with penetrating analysis, becoming a formidable strategist whose decisions reflect both worldly savvy and profound understanding."
+  },
+  "8-8": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your drive for achievement reaches peak intensity. By your 40s, you'll occupy positions of significant power and influence, commanding resources and respect with a natural gravitas that few can rival."
+  },
+  "8-9": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your personal empire-building evolves into philanthropic leadership. Over time, you'll use your wealth and authority to fund causes that uplift humanity, becoming a magnate whose legacy is measured in lives changed."
+  },
+  "8-11": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your material drive merges with spiritual purpose. By midlife, you'll wield your executive power in service of a higher vision, becoming a leader whose authority is grounded in intuition and inspired conviction."
+  },
+  "8-22": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your ambition scales to extraordinary heights. By your 40s, you'll construct organizations, infrastructures, or institutions of global significance, channeling immense personal power into projects that reshape entire industries or communities."
+  },
+  "8-33": {
+    "interaction": "Your Powerhouse birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your commanding nature evolves into selfless spiritual authority. Over time, you'll use your formidable energy not to accumulate power but to teach and heal on a scale that transforms countless lives."
+  },
+  "9-1": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your deep compassion sharpens into courageous independent leadership. By midlife, you'll stop giving yourself away to others' causes and boldly pioneer your own path, driven by a wisdom earned through lifetimes of empathy."
+  },
+  "9-2": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your universal compassion refines into exquisite diplomacy. By your 40s, you'll become a sought-after mediator whose deep understanding of human nature makes you uniquely gifted at resolving even the most entrenched conflicts."
+  },
+  "9-3": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your vast emotional depth finds joyful artistic release. Over time, your soulful perspective transforms into creative works of unusual depth and beauty, touching audiences who sense the ancient wisdom woven through your expression."
+  },
+  "9-4": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your idealism learns to produce practical results. By midlife, you'll channel your humanitarian vision into building tangible institutions that serve the common good, grounding your lofty dreams in brick-and-mortar reality."
+  },
+  "9-5": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your compassionate nature embraces radical freedom. By your 40s, you'll champion liberation for the marginalized, combining your deep empathy with a fearless willingness to challenge oppressive systems wherever you find them."
+  },
+  "9-6": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your universal love focuses into devoted personal care. Over time, you'll create a home and community that radiates warmth and healing, becoming a wise caregiver whose generosity extends from family outward to the world."
+  },
+  "9-7": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your innate wisdom deepens into extraordinary spiritual insight. By midlife, your contemplative nature and broad compassion merge into a profound understanding of existence that makes you a quiet authority on life's deepest questions."
+  },
+  "9-8": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your selfless nature acquires real-world power. By your 40s, you'll use executive authority and material resources to champion humanitarian causes, becoming a compassionate leader whose influence creates systemic positive change."
+  },
+  "9-9": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your natural compassion reaches its fullest expression. Over time, your entire life becomes an offering of service, and by midlife you'll be recognized as someone whose selfless dedication to others is truly extraordinary."
+  },
+  "9-11": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your deep empathy ascends into visionary spiritual leadership. By midlife, you'll channel your vast compassion through intuitive insight, inspiring others to awaken to their own higher purpose through your luminous example."
+  },
+  "9-22": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your humanitarian heart constructs on a grand scale. By your 40s, you'll architect charitable organizations, healing centers, or social systems that deliver your compassion to thousands in tangible, lasting ways."
+  },
+  "9-33": {
+    "interaction": "Your Old Soul birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your ancient wisdom culminates in the highest form of teaching. Over time, you'll become a spiritual luminary whose boundless compassion and profound understanding guide entire communities toward healing and enlightenment."
+  },
+  "11-1": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your intuitive flashes evolve into bold independent action. By midlife, you'll stop waiting for permission and courageously pioneer the inspired visions that have been illuminating your inner world since childhood."
+  },
+  "11-2": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your heightened awareness refines into masterful diplomacy. By your 40s, you'll use your intuitive gifts to sense what others need, becoming an inspired mediator who creates peace through almost supernatural understanding."
+  },
+  "11-3": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your spiritual downloads find vibrant artistic expression. Over time, your inspired visions pour through creative channels—writing, music, film, or art—producing works that feel divinely guided and deeply moving to audiences."
+  },
+  "11-4": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your ethereal insights learn to take physical form. By midlife, you'll ground your visionary ideas into practical structures, becoming someone who bridges the gap between inspiration and manifestation with remarkable discipline."
+  },
+  "11-5": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your spiritual sensitivity meets a growing hunger for freedom. By your 40s, you'll become a dynamic messenger of change, using your intuitive gifts to liberate others from outdated beliefs and limiting patterns."
+  },
+  "11-6": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your illuminated awareness serves loving devotion. Over time, your spiritual gifts become tools for creating a harmonious, healing home and community, making you an intuitively guided caregiver of extraordinary depth."
+  },
+  "11-7": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your intuitive knowing deepens into rigorous wisdom. By midlife, you'll merge your spiritual vision with scholarly depth, becoming a mystic-intellectual whose understanding of reality is both divinely inspired and analytically sound."
+  },
+  "11-8": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your spiritual insight acquires material power. By your 40s, you'll lead organizations or movements with visionary authority, channeling intuitive guidance into strategic decisions that produce both profit and positive impact."
+  },
+  "11-9": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your inspired awareness expands into universal service. Over time, your spiritual gifts become instruments of compassion, and you'll dedicate your visionary power to uplifting humanity on a grand and selfless scale."
+  },
+  "11-11": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your spiritual sensitivity reaches extraordinary intensity. By midlife, your intuitive channel is fully open, and you'll serve as a powerful conduit for higher wisdom that awakens and transforms everyone in your orbit."
+  },
+  "11-22": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your inspired visions manifest as world-changing structures. By your 40s, you'll architect institutions, movements, or systems that bring your spiritual insights into physical reality on a scale that serves millions."
+  },
+  "11-33": {
+    "interaction": "Your Visionary birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your intuitive gifts evolve into the highest form of spiritual guidance. Over time, you'll become a radiant teacher whose illuminated presence heals and awakens, guiding others toward their own divine potential."
+  },
+  "22-1": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means you're destined to create something entirely original and lasting. By your 40s, you'll feel an unstoppable urge to build your own institution, system, or body of work."
+  },
+  "22-2": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your grand architectural vision softens into collaborative partnership. By your 40s, you'll realize that your greatest constructions are built through diplomatic alliances, not solo effort, creating harmony on a massive scale."
+  },
+  "22-3": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your structural genius finds joyful artistic expression. Over time, you'll infuse your large-scale projects with beauty and creativity, producing works that are both monumental in scope and deeply inspiring to behold."
+  },
+  "22-4": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your capacity for construction reaches its absolute peak. By midlife, your disciplined mastery produces enduring legacies—buildings, corporations, or systems—that stand as permanent testaments to human effort and vision."
+  },
+  "22-5": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your grand constructions serve the cause of freedom. By your 40s, you'll build innovative platforms, organizations, or systems specifically designed to liberate people from limitations and expand human possibility."
+  },
+  "22-6": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your large-scale vision is rooted in deep caring. Over time, you'll construct institutions—schools, hospitals, communities—that nurture and protect, channeling your architectural power into creating safe havens for those in need."
+  },
+  "22-7": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your practical mastery deepens into contemplative wisdom. By midlife, you'll step back from building to understand the deeper meaning of your creations, becoming a philosopher-architect whose works embody profound truth."
+  },
+  "22-8": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your constructive genius merges with commanding power. By your 40s, you'll lead major enterprises with both visionary scope and executive force, becoming an authority figure whose achievements reshape entire landscapes."
+  },
+  "22-9": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your monumental building serves universal compassion. Over time, your projects increasingly focus on uplifting humanity, and by midlife your constructions become vehicles for delivering healing and hope on a global scale."
+  },
+  "22-11": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your structural mastery is guided by spiritual vision. By midlife, you'll build institutions that serve higher consciousness, creating physical spaces and systems through which divine inspiration flows into the material world."
+  },
+  "22-22": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your constructive potential is doubled to extraordinary proportions. By your 40s, you're called to architect projects of truly historic significance—legacies that reshape civilizations and endure for generations beyond your lifetime."
+  },
+  "22-33": {
+    "interaction": "Your Master Builder birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your grand constructions evolve into vehicles for spiritual teaching. Over time, you'll build institutions and systems whose ultimate purpose is to heal and enlighten, merging structural mastery with compassionate wisdom."
+  },
+  "33-1": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Pioneer maturity ({matValue}) means your selfless compassion evolves into courageous independent leadership. By midlife, you'll stop dimming your light for others and boldly pioneer new approaches to healing and teaching that are entirely your own."
+  },
+  "33-2": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Peacemaker maturity ({matValue}) means your healing gifts refine into exquisite diplomatic grace. By your 40s, you'll mediate conflicts with such loving wisdom that warring parties find peace through your gentle, compassionate presence alone."
+  },
+  "33-3": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Creative maturity ({matValue}) means your compassionate wisdom finds joyful artistic expression. Over time, you'll channel your healing energy through creative works—songs, stories, or visual art—that mend hearts and inspire hope wherever they reach."
+  },
+  "33-4": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Builder maturity ({matValue}) means your spiritual gifts ground into practical service. By midlife, you'll build tangible healing structures—clinics, programs, organizations—that deliver your compassion in systematic, sustainable ways that endure long after your direct involvement."
+  },
+  "33-5": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Liberator maturity ({matValue}) means your healing mission embraces radical freedom. By your 40s, you'll liberate others from emotional and spiritual bondage, using your profound compassion to break chains and open doors that seemed permanently sealed."
+  },
+  "33-6": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Nurturer maturity ({matValue}) means your cosmic compassion finds its deepest expression in devoted caregiving. Over time, your home becomes a temple of healing, and your nurturing presence becomes so powerful that it transforms everyone who enters your life."
+  },
+  "33-7": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Sage maturity ({matValue}) means your intuitive healing deepens into scholarly wisdom. By midlife, you'll merge your compassionate gifts with rigorous study, becoming a teacher-healer whose understanding is both spiritually profound and intellectually masterful."
+  },
+  "33-8": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with an Authority maturity ({matValue}) means your healing mission acquires worldly power. By your 40s, you'll command resources and influence that amplify your compassion exponentially, building healing empires that serve thousands through executive strength and spiritual grace."
+  },
+  "33-9": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Humanitarian maturity ({matValue}) means your already vast compassion expands to embrace all of humanity. Over time, your healing gifts and selfless service merge into a life of extraordinary devotion, making you a beacon of universal love."
+  },
+  "33-11": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with an Illuminated maturity ({matValue}) means your compassionate gifts are amplified by visionary insight. By midlife, you'll channel healing energy and spiritual illumination simultaneously, becoming a radiant presence whose very existence uplifts and awakens those around you."
+  },
+  "33-22": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Master Builder maturity ({matValue}) means your healing compassion constructs on a monumental scale. By your 40s, you'll architect institutions of healing and education—hospitals, schools, foundations—that deliver your transformative love to communities worldwide."
+  },
+  "33-33": {
+    "interaction": "Your Master Healer birthday ({bdayValue}) combined with a Master Teacher maturity ({matValue}) means your spiritual gifts reach their absolute zenith. By midlife, you embody the highest expression of compassionate wisdom, becoming a once-in-a-generation teacher whose healing presence transforms everyone it touches."
+  }
+}

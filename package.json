@@ -1,14 +1,14 @@
 {
   "name": "numerologypdf",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "generate-enhanced-pdf.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "generate": "node generate-enhanced-pdf.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Data-driven numerology PDF blueprint generator",
   "dependencies": {
     "puppeteer": "^24.37.5"
   }

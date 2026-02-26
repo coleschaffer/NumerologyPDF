@@ -1,0 +1,1946 @@
+{
+  "1": {
+    "name": "The Pioneer",
+    "traits": [
+      "Ambitious",
+      "Independent",
+      "Original"
+    ],
+    "description": "Life Path 1 is the vibration of pure creative force. {firstName} arrived in this lifetime to lead, not follow. Where others wait for permission, {firstName} is already moving. This is the energy of the self-starter, the one who builds something from nothing and reshapes reality through sheer will. {firstName} does not need validation to act — {firstName} needs a vision worth pursuing. The challenge is that {firstName}'s drive can alienate the very people {firstName} needs. {firstName}'s greatest lesson is learning that true leadership isn't about being first; it's about making others believe they can follow.",
+    "strengths": "Natural leadership, creative originality, decisive action, entrepreneurial instinct, unwavering determination",
+    "challenges": "Stubbornness, impatience with others, fear of vulnerability, workaholic tendencies, difficulty delegating",
+    "hiddenTalent": "The ability to transmute fear into forward motion. Where others freeze under pressure, {firstName}'s nervous system converts anxiety into fuel, making {firstName} most powerful in moments of crisis.",
+    "professionalTrap": "Accepting leadership titles without real authority. {firstName} needs genuine decision-making power; roles where {firstName} must execute someone else's vision without input will erode {firstName}'s confidence and motivation within months.",
+    "journalPrompts": [
+      "What would you create if failure were literally impossible?",
+      "When was the last time you let someone else lead — and what did that teach you?",
+      "Describe the version of yourself you're most afraid to become. What does that fear protect?"
+    ],
+    "famousPeople": [
+      {
+        "name": "Martin Luther King Jr.",
+        "desc": "Visionary leader who forged a new path for millions"
+      },
+      {
+        "name": "Steve Jobs",
+        "desc": "Relentless innovator who refused to accept the world as it was"
+      },
+      {
+        "name": "Lady Gaga",
+        "desc": "Fiercely original artist who turned individuality into empire"
+      },
+      {
+        "name": "Tom Hanks",
+        "desc": "Quiet authority that commands every room without demanding attention"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "desc": "Bold creative force who carves her own lane in every role"
+      },
+      {
+        "name": "Mikhail Gorbachev",
+        "desc": "Pioneering leader who dared to reshape an entire system"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Low",
+        "dynamic": "Two alphas: exhilarating or explosive, rarely in between"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Leader + Diplomat: natural balance of strength and sensitivity"
+      },
+      {
+        "lp": 3,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Creative fire meets expressive spark; inspiring and fun"
+      },
+      {
+        "lp": 4,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Vision meets structure; powerful when roles are clear"
+      },
+      {
+        "lp": 5,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Freedom-loving duo; thrilling but needs grounding"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Protector meets nurturer; deeply stable and loving"
+      },
+      {
+        "lp": 7,
+        "love": "High",
+        "friendship": "Medium",
+        "family": "Medium",
+        "dynamic": "Pioneer + Seeker: mutual respect for independence"
+      },
+      {
+        "lp": 8,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Power couple energy; unstoppable when aligned on goals"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Ambition meets compassion; each elevates the other's purpose"
+      }
+    ],
+    "relationshipPattern": "As a 1, {firstName} tends to attract partners who admire {firstName}'s strength but later resent {firstName}'s independence. {firstName} falls fast for people who challenge {firstName} intellectually, then pulls away when emotional vulnerability is required. The pattern breaks when {firstName} learns that needing someone is not the same as being weak.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 2s and 6s. A 2 softens {firstName}'s edges without diminishing {firstName}'s fire. A 6 creates the stable home base {firstName} secretly craves. The key in any relationship: {firstName} must let {firstName}'s partner lead sometimes — not as a concession, but as an act of trust.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward initiative, original thinking, and the courage to build something new. {firstName} is not wired for roles that require following rigid scripts or deferring to slow-moving hierarchies.",
+    "careers": [
+      {
+        "iconKey": "search",
+        "title": "Entrepreneurship & Innovation",
+        "desc": "Startup founder, product visionary, venture development, business strategy. Any role where {firstName} can turn raw ideas into reality without waiting for approval."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Technology & Leadership",
+        "desc": "CTO, engineering lead, creative director, project architect. Positions where {firstName} sets the direction and others execute the plan."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Creative Direction & Media",
+        "desc": "Film direction, brand strategy, content creation, publishing. Fields where {firstName}'s singular vision becomes the product itself."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Coaching & Motivation",
+        "desc": "Executive coaching, motivational speaking, personal development, mentorship. {firstName}'s {suName} combined with Life Path 1 creates a natural catalyst for transformation in others."
+      }
+    ],
+    "pathsToAvoid": "Bureaucratic government roles, positions requiring consensus for every decision, assistant or support roles that cap {firstName}'s authority, and any environment where seniority matters more than merit. {firstName}'s numbers indicate these structures will trigger frustration and career stagnation within the first year.",
+    "element": "Fire",
+    "elementDescription": "Fire is the element of will, creation, and transformation. It reflects {firstName}'s Life Path 1's natural drive to initiate and lead. {firstName} processes the world through instinct and action first, deliberation second. {firstName}'s power increases in sunlight, in warm climates, and during summer months when the world is alive with energy.",
+    "powerColors": [
+      {
+        "name": "Crimson Red",
+        "desc": "Courage and decisive action. Wear when launching new projects or entering negotiations.",
+        "hex": "#DC2626"
+      },
+      {
+        "name": "Gold",
+        "desc": "Authority and personal power. Ideal for leadership moments and public appearances.",
+        "hex": "#F59E0B"
+      },
+      {
+        "name": "Bright Orange",
+        "desc": "Creative momentum and confidence. Use in workspaces where innovation matters.",
+        "hex": "#F97316"
+      }
+    ],
+    "powerNumbers": [
+      1,
+      10,
+      19,
+      28,
+      37
+    ],
+    "bestCompatibility": "Life Path 2 & 6"
+  },
+  "2": {
+    "name": "The Diplomat",
+    "traits": [
+      "Intuitive",
+      "Harmonious",
+      "Empathic"
+    ],
+    "description": "Life Path 2 is the most emotionally intelligent vibration in numerology. {firstName} came into this world wired to feel everything — not as weakness, but as a form of intelligence most people will never possess. {firstName} reads rooms the way analysts read data: instantly, unconsciously, and with startling accuracy. This is the path of the mediator, the one who holds space for opposing forces and finds the thread that connects them. {firstName}'s power is not loud. It is the quiet gravity that holds relationships, teams, and families together when everything else threatens to fall apart.",
+    "strengths": "Emotional intelligence, diplomatic skill, deep intuition, patience, partnership mastery",
+    "challenges": "People-pleasing, hypersensitivity, indecisiveness, self-neglect, absorbing others' emotions",
+    "hiddenTalent": "The ability to feel the truth before it's spoken. {firstName}'s nervous system registers dishonesty, tension, and unspoken needs with a precision that borders on psychic — because it essentially is.",
+    "professionalTrap": "Becoming the emotional backbone of a team without recognition or compensation. {firstName} naturally absorbs group tension, and organizations will exploit this gift unless {firstName} sets boundaries around {firstName}'s emotional labor.",
+    "journalPrompts": [
+      "What need have you been ignoring in yourself while tending to everyone else's?",
+      "When was the last time you said no without guilt — and how did it feel?",
+      "Describe a relationship where your sensitivity was treated as a strength, not a problem."
+    ],
+    "famousPeople": [
+      {
+        "name": "Barack Obama",
+        "desc": "Master diplomat who led through empathy and measured composure"
+      },
+      {
+        "name": "Jennifer Aniston",
+        "desc": "Warm presence who builds lasting connections in every arena"
+      },
+      {
+        "name": "Kanye West",
+        "desc": "Hypersensitive creative whose emotional depth fuels radical expression"
+      },
+      {
+        "name": "Emma Watson",
+        "desc": "Quiet advocate who channels sensitivity into systemic change"
+      },
+      {
+        "name": "Tim Burton",
+        "desc": "Gentle visionary who transforms inner feeling into otherworldly art"
+      },
+      {
+        "name": "Diana Ross",
+        "desc": "Graceful collaborator whose presence elevates everyone around her"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Leader + Diplomat: natural balance of strength and tenderness"
+      },
+      {
+        "lp": 2,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Double sensitivity: deeply nurturing but needs external grounding"
+      },
+      {
+        "lp": 3,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Joy meets depth; the 3 draws out the 2's playful side"
+      },
+      {
+        "lp": 4,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Emotional intelligence meets stability; rock-solid foundation"
+      },
+      {
+        "lp": 5,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Low",
+        "dynamic": "Freedom vs. closeness; exciting but emotionally risky"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Two nurturers: beautiful harmony if neither loses self"
+      },
+      {
+        "lp": 7,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Deep emotional + intellectual bond; rare harmony"
+      },
+      {
+        "lp": 8,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Power vs. gentleness; works when the 8 values emotional depth"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Shared compassion and idealism; a deeply meaningful connection"
+      }
+    ],
+    "relationshipPattern": "As a 2, {firstName} tends to pour everything into relationships while quietly keeping score of what {firstName} gives versus what {firstName} receives. {firstName} attracts strong personalities who are drawn to {firstName}'s warmth, then feels invisible when {firstName}'s own needs go unnoticed. The pattern breaks when {firstName} stops hinting and starts asking directly.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 6s and 8s. A 6 mirrors {firstName}'s devotion and creates a partnership of genuine equals. An 8 provides the strength and decisiveness {firstName} admires, freeing {firstName} to lead emotionally. The key in any relationship: {firstName} must voice {firstName}'s needs before resentment builds — not after.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward emotional intelligence, collaboration, and the ability to create harmony in complex human systems. {firstName} is not wired for cutthroat environments that reward aggression over connection.",
+    "careers": [
+      {
+        "iconKey": "search",
+        "title": "Mediation & Human Resources",
+        "desc": "Conflict resolution, HR leadership, organizational psychology, diplomacy. Any role where reading people accurately is the most valuable skill in the room."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "UX Design & User Research",
+        "desc": "User experience design, accessibility consulting, customer insights, product empathy. Roles where understanding human needs shapes what gets built."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Counseling & Social Work",
+        "desc": "Therapy, social work, pastoral care, community organizing. Fields where {firstName}'s natural empathy becomes the primary instrument of change."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Healing & Holistic Arts",
+        "desc": "Energy work, music therapy, wellness coaching, integrative health. {firstName}'s {suName} combined with Life Path 2 creates a natural channel for healing through presence and intuition."
+      }
+    ],
+    "pathsToAvoid": "High-pressure sales environments, solo competitive roles, positions requiring constant confrontation, and any workplace that dismisses emotional intelligence as soft. {firstName}'s numbers indicate these settings will deplete {firstName}'s core energy and lead to anxiety within months.",
+    "element": "Water",
+    "elementDescription": "Water is the element of emotion, intuition, and hidden currents. It reflects {firstName}'s Life Path 2's natural ability to feel what lies beneath the surface. {firstName} processes the world through empathy and resonance first, analysis second. {firstName}'s power increases near bodies of water, during the evening hours, and in the quiet seasons of autumn and winter.",
+    "powerColors": [
+      {
+        "name": "Soft Silver",
+        "desc": "Intuition and inner clarity. Wear when making decisions that require emotional precision.",
+        "hex": "#CBD5E1"
+      },
+      {
+        "name": "Peach",
+        "desc": "Warmth and approachability. Ideal for relationship-building and collaborative settings.",
+        "hex": "#FDBA74"
+      },
+      {
+        "name": "Moonlight Blue",
+        "desc": "Calm and emotional balance. Use in personal spaces where you restore your energy.",
+        "hex": "#7DD3FC"
+      }
+    ],
+    "powerNumbers": [
+      2,
+      11,
+      20,
+      29,
+      38
+    ],
+    "bestCompatibility": "Life Path 6 & 8"
+  },
+  "3": {
+    "name": "The Communicator",
+    "traits": [
+      "Expressive",
+      "Creative",
+      "Magnetic"
+    ],
+    "description": "Life Path 3 is the vibration of pure creative expression. {firstName} was born with a gift that most people spend their entire lives trying to develop: the ability to take what lives inside and make others feel it. Words, images, sound, movement — the medium almost doesn't matter. What matters is that {firstName} creates. When {firstName} doesn't, the energy turns inward and becomes restlessness, anxiety, or scattered chaos. {firstName}'s challenge is not finding inspiration — it arrives constantly, unbidden. {firstName}'s challenge is choosing which inspiration to honor and seeing it through to completion rather than chasing the next bright spark.",
+    "strengths": "Verbal and artistic talent, infectious optimism, social magnetism, visionary imagination, emotional expressiveness",
+    "challenges": "Scattered focus, emotional volatility, superficiality under stress, fear of criticism, unfinished projects",
+    "hiddenTalent": "The ability to shift the emotional energy of any room simply by walking into it. {firstName}'s presence is a frequency — when {firstName} is centered, {firstName} elevates everyone around {firstName} without saying a word.",
+    "professionalTrap": "Being cast as the entertainer rather than the strategist. {firstName}'s charisma makes others underestimate {firstName}'s depth, and {firstName} may unconsciously play along to avoid the vulnerability of being taken seriously.",
+    "journalPrompts": [
+      "What creative project have you abandoned that still whispers to you at night?",
+      "When you make people laugh, what emotion are you actually protecting yourself from?",
+      "Describe the difference between performing for approval and creating from truth."
+    ],
+    "famousPeople": [
+      {
+        "name": "John Travolta",
+        "desc": "Born entertainer whose expressive energy commands every stage"
+      },
+      {
+        "name": "Christina Aguilera",
+        "desc": "Raw vocal power channeled through fearless self-expression"
+      },
+      {
+        "name": "Snoop Dogg",
+        "desc": "Effortless charisma that turned personality into cultural force"
+      },
+      {
+        "name": "Reese Witherspoon",
+        "desc": "Radiant communicator who builds empires through charm and vision"
+      },
+      {
+        "name": "David Bowie",
+        "desc": "Boundless creative reinvention driven by expressive urgency"
+      },
+      {
+        "name": "Celine Dion",
+        "desc": "Emotional depth transformed into universally felt artistic power"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Creative spark meets driven ambition; inspiring and dynamic"
+      },
+      {
+        "lp": 2,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Joy meets depth; the 2 grounds the 3's scattered energy"
+      },
+      {
+        "lp": 3,
+        "love": "Medium",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Double creative fire: dazzling together but needs substance beneath"
+      },
+      {
+        "lp": 4,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Freedom vs. structure; opposites that teach each other enormously"
+      },
+      {
+        "lp": 5,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Party meets party; magnetic and fun but can lack depth"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Creative soul meets devoted heart; a deeply fulfilling bond"
+      },
+      {
+        "lp": 7,
+        "love": "Medium",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Surface sparkle meets hidden depth; fascinating friction"
+      },
+      {
+        "lp": 8,
+        "love": "High",
+        "friendship": "Medium",
+        "family": "Medium",
+        "dynamic": "Creative vision meets executive power; potent if egos align"
+      },
+      {
+        "lp": 9,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared artistry and idealism; a deeply creative partnership"
+      }
+    ],
+    "relationshipPattern": "As a 3, {firstName} attracts admirers effortlessly but struggles to let them see past the performance. {firstName} uses humor and charm as armor, then feels lonely when people love the show but don't know the person behind it. The pattern breaks when {firstName} risks being boring, quiet, and real with someone — and discovers {firstName} is still loved.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 5s and 6s. A 5 matches {firstName}'s energy and appetite for life, creating a partnership that never grows stale. A 6 provides the emotional anchor {firstName} needs to channel scattered brilliance into something lasting. The key in any relationship: {firstName} must let {firstName}'s partner see the unedited version — not just the highlight reel.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward self-expression, social intelligence, and the ability to move people emotionally. {firstName} is not wired for repetitive, solitary roles that offer no audience and no creative latitude.",
+    "careers": [
+      {
+        "iconKey": "search",
+        "title": "Media & Communications",
+        "desc": "Broadcasting, journalism, public relations, social media strategy. Any role where {firstName}'s voice — literal or figurative — is the product."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Creative Technology & Content",
+        "desc": "Video production, podcast creation, interactive design, creative direction. Roles where storytelling and technology intersect."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Writing & Performing Arts",
+        "desc": "Screenwriting, comedy, theater, music, spoken word. Fields where emotional truth expressed artfully is the highest currency."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Teaching & Inspirational Coaching",
+        "desc": "Arts education, motivational speaking, creative therapy, youth mentorship. {firstName}'s {suName} combined with Life Path 3 creates a natural ability to awaken creativity and confidence in others."
+      }
+    ],
+    "pathsToAvoid": "Data entry, isolated back-office work, rigid compliance roles, and any position where {firstName} cannot speak, create, or interact with people. {firstName}'s numbers indicate that silence and repetition will trigger depression and creative atrophy faster than any external failure could.",
+    "element": "Fire",
+    "elementDescription": "Fire is the element of expression, passion, and radiant energy. It reflects {firstName}'s Life Path 3's natural ability to illuminate every space {firstName} enters. {firstName} processes the world through feeling and imagination first, structure second. {firstName}'s power increases in bright environments, during spring and summer, and in any setting where laughter and music are present.",
+    "powerColors": [
+      {
+        "name": "Sunflower Yellow",
+        "desc": "Joy and creative confidence. Wear when performing, presenting, or pitching ideas.",
+        "hex": "#FACC15"
+      },
+      {
+        "name": "Coral",
+        "desc": "Warmth and social magnetism. Ideal for networking and collaborative gatherings.",
+        "hex": "#FB7185"
+      },
+      {
+        "name": "Turquoise",
+        "desc": "Authentic expression and calm clarity. Use when you need to create from truth, not performance.",
+        "hex": "#2DD4BF"
+      }
+    ],
+    "powerNumbers": [
+      3,
+      12,
+      21,
+      30,
+      39
+    ],
+    "bestCompatibility": "Life Path 5 & 6"
+  },
+  "4": {
+    "name": "The Builder",
+    "traits": [
+      "Disciplined",
+      "Reliable",
+      "Methodical"
+    ],
+    "description": "Life Path 4 is the foundation upon which everything lasting is built. {firstName} did not come into this life to chase trends or improvise — {firstName} came to construct something that endures. While others dream, {firstName} draws blueprints. While others start, {firstName} finishes. This is the energy of mastery through discipline, the slow accumulation of effort that one day becomes undeniable. {firstName}'s power is not glamorous, and that is precisely why most people underestimate it. {firstName}'s greatest risk is not failure — it is building someone else's dream so perfectly that {firstName} forgets to build {firstName}'s own.",
+    "strengths": "Relentless work ethic, organizational mastery, loyalty, practical intelligence, systematic thinking",
+    "challenges": "Rigidity, fear of change, workaholism, difficulty expressing emotions, excessive self-criticism",
+    "hiddenTalent": "The ability to see the flaw in any system and know exactly how to fix it. {firstName}'s mind runs structural diagnostics constantly — {firstName} spots what will break long before anyone else notices the crack.",
+    "professionalTrap": "Becoming indispensable at a level below {firstName}'s capability. {firstName}'s reliability makes others dependent on {firstName} in roles that no longer challenge {firstName}, trapping {firstName} in competence rather than growth.",
+    "journalPrompts": [
+      "What would you build if you gave yourself permission to build it only for yourself?",
+      "When was the last time you rested without calling it lazy?",
+      "Describe a moment when letting go of control led to something better than your plan."
+    ],
+    "famousPeople": [
+      {
+        "name": "Oprah Winfrey",
+        "desc": "Built an empire brick by brick through relentless discipline and vision"
+      },
+      {
+        "name": "Arnold Schwarzenegger",
+        "desc": "Systematic architect of success across bodybuilding, film, and politics"
+      },
+      {
+        "name": "Elton John",
+        "desc": "Decades of disciplined craft beneath flamboyant creative expression"
+      },
+      {
+        "name": "Bill Gates",
+        "desc": "Methodical builder who transformed patient strategy into global impact"
+      },
+      {
+        "name": "Kim Kardashian",
+        "desc": "Strategic architect who constructed a business empire from the ground up"
+      },
+      {
+        "name": "Clint Eastwood",
+        "desc": "Quiet endurance and craftsmanship sustained across a legendary career"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Vision meets structure; powerful when the 1 leads and the 4 builds"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Stability meets sensitivity; deeply nurturing partnership"
+      },
+      {
+        "lp": 3,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Structure vs. spontaneity; challenging but growth-inducing"
+      },
+      {
+        "lp": 4,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Double builders: unshakable foundation but needs spontaneity"
+      },
+      {
+        "lp": 5,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "Low",
+        "dynamic": "Order vs. chaos; intense attraction but fundamentally different wiring"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Builder meets nurturer; one of the most stable pairings in numerology"
+      },
+      {
+        "lp": 7,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Structure vs. freedom; mutual respect grows slowly over time"
+      },
+      {
+        "lp": 8,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Foundation meets ambition; a powerhouse partnership built to last"
+      },
+      {
+        "lp": 9,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Practical meets idealistic; works when both respect the other's lens"
+      }
+    ],
+    "relationshipPattern": "As a 4, {firstName} shows love through acts of service and reliability rather than words or grand gestures. {firstName} attracts partners who crave {firstName}'s stability but eventually push against {firstName}'s need for structure. The pattern repeats: {firstName} gives everything, feels unappreciated, and builds walls instead of bridges. The pattern breaks when {firstName} learns to say what {firstName} feels, not just what {firstName} does.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 6s and 8s. A 6 shares {firstName}'s devotion to home and family, creating a partnership that feels like coming home. An 8 matches {firstName}'s ambition and work ethic, building something neither could achieve alone. The key in any relationship: {firstName} must schedule unstructured time with {firstName}'s partner — love cannot be optimized like a project.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward precision, endurance, and the ability to turn chaos into order. {firstName} is not wired for roles that change direction daily or reward improvisation over preparation.",
+    "careers": [
+      {
+        "iconKey": "search",
+        "title": "Finance & Operations",
+        "desc": "Accounting, financial planning, operations management, supply chain logistics. Any role where accuracy and systematic thinking separate the exceptional from the adequate."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Engineering & Architecture",
+        "desc": "Civil engineering, software engineering, urban planning, systems architecture. Roles where what {firstName} builds must stand the test of time and pressure."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Law & Compliance",
+        "desc": "Contract law, regulatory compliance, policy development, technical editing. Fields where precision with language and process creates measurable value."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Wellness & Physical Therapy",
+        "desc": "Rehabilitation therapy, occupational health, fitness programming, structural bodywork. {firstName}'s {suName} combined with Life Path 4 creates a natural ability to rebuild and restore what has been broken."
+      }
+    ],
+    "pathsToAvoid": "Roles with undefined expectations, startup chaos without clear systems, purely creative positions with no measurable outcomes, and any environment that punishes process in favor of speed. {firstName}'s numbers indicate that structureless work environments will trigger anxiety and erode {firstName}'s confidence within weeks.",
+    "element": "Earth",
+    "elementDescription": "Earth is the element of foundation, endurance, and tangible reality. It reflects {firstName}'s Life Path 4's natural drive to build things that last. {firstName} processes the world through structure and sensory experience first, abstraction second. {firstName}'s power increases in nature, in grounded physical spaces, and during autumn when the world consolidates its harvest.",
+    "powerColors": [
+      {
+        "name": "Forest Green",
+        "desc": "Growth and grounded stability. Wear during important meetings and long-term planning sessions.",
+        "hex": "#166534"
+      },
+      {
+        "name": "Slate Brown",
+        "desc": "Endurance and quiet authority. Ideal for workspaces and environments where focus is essential.",
+        "hex": "#78716C"
+      },
+      {
+        "name": "Deep Navy",
+        "desc": "Trustworthiness and structural clarity. Use when presenting plans or building credibility.",
+        "hex": "#1E3A5F"
+      }
+    ],
+    "powerNumbers": [
+      4,
+      13,
+      22,
+      31,
+      40
+    ],
+    "bestCompatibility": "Life Path 6 & 8"
+  },
+  "5": {
+    "name": "The Adventurer",
+    "traits": [
+      "Versatile",
+      "Freedom-Seeking",
+      "Sensory-Driven"
+    ],
+    "description": "Life Path 5 is the most dynamic vibration in numerology. {firstName} is wired for movement, change, and sensory experience. Where others crave stability, {firstName} craves the unknown. This is not restlessness for its own sake — it is a soul-level need to taste every flavor life offers before committing to any single one. {firstName}'s greatest growth comes through direct experience, not theory. {firstName} learns by doing, by failing, by adapting. The world is {firstName}'s classroom, and {firstName} refuses to sit still long enough for boredom to settle in. {firstName}'s challenge is knowing when freedom becomes avoidance.",
+    "strengths": "Extraordinary adaptability, magnetic charisma, quick thinking, resourcefulness, courage under change",
+    "challenges": "Commitment avoidance, sensory overindulgence, scattered focus, impatience with routine, emotional unavailability",
+    "hiddenTalent": "The ability to walk into any situation and immediately adapt. {firstName}'s nervous system is calibrated for rapid change — what overwhelms others energizes {firstName}, making {firstName} invaluable in crisis moments.",
+    "professionalTrap": "Trading depth for novelty. {firstName} starts strong in every new role but loses interest once the learning curve flattens. Without intentional commitment, {firstName} builds a résumé of half-finished chapters instead of a career.",
+    "journalPrompts": [
+      "What are you running toward — and what might you be running from?",
+      "Describe a moment when staying put taught you more than leaving ever could.",
+      "What would your life look like if freedom and commitment weren't opposites?"
+    ],
+    "famousPeople": [
+      {
+        "name": "Abraham Lincoln",
+        "desc": "Transformed a nation through courageous adaptation to crisis"
+      },
+      {
+        "name": "Angelina Jolie",
+        "desc": "Restless spirit channeled into global humanitarian adventure"
+      },
+      {
+        "name": "Mick Jagger",
+        "desc": "Embodiment of sensory freedom and relentless reinvention"
+      },
+      {
+        "name": "Vincent van Gogh",
+        "desc": "Wanderer who turned restless intensity into immortal art"
+      },
+      {
+        "name": "Beyoncé",
+        "desc": "Fearless evolution across every stage of a dynamic career"
+      },
+      {
+        "name": "Malcolm X",
+        "desc": "Radical transformation through lived experience and conviction"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Two independent forces; thrilling but competitive edge"
+      },
+      {
+        "lp": 2,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Sensitivity meets impulsiveness; patience required on both sides"
+      },
+      {
+        "lp": 3,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Magnetic pairing; creativity and adventure fuel each other"
+      },
+      {
+        "lp": 4,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "Medium",
+        "dynamic": "Freedom vs. structure; friction builds unless boundaries are honored"
+      },
+      {
+        "lp": 5,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Double wildfire; exhilarating but no one pumps the brakes"
+      },
+      {
+        "lp": 6,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Nurturer tries to anchor the wanderer; love-hate tension"
+      },
+      {
+        "lp": 7,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Adventure meets mystery; electric curiosity between both"
+      },
+      {
+        "lp": 8,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Power meets freedom; mutual respect if neither controls"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared worldliness and open hearts; natural philosophical allies"
+      }
+    ],
+    "relationshipPattern": "As a 5, {firstName} attracts lovers who are fascinated by {firstName}'s energy but then try to contain it. This creates a recurring cycle: intense attraction followed by suffocation followed by flight. {firstName} must learn that the right partner will never ask {firstName} to shrink — but {firstName} must stop testing them by threatening to leave.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 1s and 3s. A 1 matches {firstName}'s independence without trying to cage it. A 3 keeps {firstName} stimulated with creative spontaneity. The key in any relationship: {firstName} must distinguish between genuine incompatibility and {firstName}'s reflexive fear of staying.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward adaptability, variety, and direct engagement with the world. {firstName} is not wired for roles that demand routine repetition or long-term monotony.",
+    "careers": [
+      {
+        "iconKey": "search",
+        "title": "Travel & Exploration",
+        "desc": "Travel journalism, international consulting, cultural research, field reporting. Any role where the world is the office and no two days are identical."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Media & Communications",
+        "desc": "Public relations, digital marketing, broadcast media, content strategy. Roles that demand quick pivots and constant engagement with new ideas."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Entrepreneurship & Sales",
+        "desc": "Startup ventures, freelance writing, motivational speaking, brand development. Fields that reward persuasion, adaptability, and self-direction."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Crisis & Emergency Work",
+        "desc": "Emergency response, adventure therapy, conflict mediation. {firstName}'s {suName} combined with Life Path 5 creates a natural first responder to chaos."
+      }
+    ],
+    "pathsToAvoid": "Repetitive data entry, rigid corporate hierarchies, long-term administrative roles, and any position requiring {firstName} to follow the same script daily. {firstName}'s numbers indicate these environments will trigger self-sabotage within months as {firstName}'s spirit rebels against confinement.",
+    "element": "Air",
+    "elementDescription": "Air is the element of movement, intellect, and boundless curiosity. It reflects {firstName}'s Life Path 5's need to circulate freely and gather experience from every direction. {firstName} processes the world through motion and sensation first, reflection second. {firstName}'s power increases in open spaces, during windy weather, and in the transitional months of spring and autumn.",
+    "powerColors": [
+      {
+        "name": "Turquoise",
+        "desc": "Freedom and open communication. Wear when making bold decisions.",
+        "hex": "#06B6D4"
+      },
+      {
+        "name": "Tangerine",
+        "desc": "Adventure and creative energy. Ideal for travel and new beginnings.",
+        "hex": "#FB923C"
+      },
+      {
+        "name": "Electric Blue",
+        "desc": "Mental clarity and quick thinking. Use in workspaces that demand agility.",
+        "hex": "#3B82F6"
+      }
+    ],
+    "powerNumbers": [
+      5,
+      14,
+      23,
+      32,
+      41
+    ],
+    "bestCompatibility": "Life Path 1 & 3"
+  },
+  "6": {
+    "name": "The Nurturer",
+    "traits": [
+      "Compassionate",
+      "Responsible",
+      "Harmony-Seeking"
+    ],
+    "description": "Life Path 6 carries the heaviest heart in numerology. {firstName} is wired for love, responsibility, and the relentless pursuit of harmony. Where others see a room, {firstName} sees who in it is hurting. This is not a choice — it is a compulsion encoded in {firstName}'s very vibration. {firstName}'s instinct is to heal, to fix, to hold everything together. {firstName}'s greatest gift is creating sanctuary wherever {firstName} goes. But {firstName}'s deepest wound comes from the same place: {firstName} gives until there is nothing left, then wonders why {firstName} feels hollow. {firstName}'s lesson is that self-sacrifice is not the same as love.",
+    "strengths": "Unconditional compassion, domestic wisdom, aesthetic sensibility, loyalty, natural counseling ability",
+    "challenges": "Martyrdom, controlling tendencies disguised as care, boundary erosion, guilt addiction, enabling others",
+    "hiddenTalent": "The ability to sense emotional dissonance before anyone speaks. {firstName} reads a room the way a musician reads a chord — {firstName} knows instantly when something is off-key, even when everyone else is pretending it sounds fine.",
+    "professionalTrap": "Becoming the emotional caretaker of {firstName}'s workplace. {firstName} will absorb everyone's problems until {firstName}'s own performance suffers, then blame {firstName}'s own inadequacy rather than {firstName}'s broken boundaries.",
+    "journalPrompts": [
+      "When was the last time you gave yourself the same compassion you give everyone else?",
+      "What would your life look like if you stopped earning love and simply received it?",
+      "Describe a boundary you need to set — and what fear is stopping you from setting it."
+    ],
+    "famousPeople": [
+      {
+        "name": "John Lennon",
+        "desc": "Channeled deep love into music that sought to heal the world"
+      },
+      {
+        "name": "Jessica Alba",
+        "desc": "Devoted entrepreneur who builds businesses rooted in family values"
+      },
+      {
+        "name": "Albert Einstein",
+        "desc": "Driven by a profound sense of responsibility to humanity"
+      },
+      {
+        "name": "Stevie Wonder",
+        "desc": "Expressed boundless compassion through transcendent artistry"
+      },
+      {
+        "name": "Claire Danes",
+        "desc": "Emotional depth and nurturing intensity in every role"
+      },
+      {
+        "name": "Michael Caine",
+        "desc": "Quiet devotion to craft, family, and those he mentors"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Caretaker meets individualist; works when both flex"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Two hearts wide open; deeply nurturing and harmonious"
+      },
+      {
+        "lp": 3,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Joy meets warmth; creative household full of laughter"
+      },
+      {
+        "lp": 4,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Stability meets devotion; the classic strong foundation"
+      },
+      {
+        "lp": 5,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Nurturer vs. wanderer; tension unless freedom is respected"
+      },
+      {
+        "lp": 6,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Double caretaker; beautiful but someone must receive"
+      },
+      {
+        "lp": 7,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "Very High",
+        "dynamic": "Warmth vs. solitude; family context bridges the gap"
+      },
+      {
+        "lp": 8,
+        "love": "High",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Heart meets ambition; powerful partnership with shared goals"
+      },
+      {
+        "lp": 9,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared devotion to service; a deeply purposeful bond"
+      }
+    ],
+    "relationshipPattern": "As a 6, {firstName} attracts people who need healing — and {firstName} confuses being needed with being loved. This creates a recurring cycle: {firstName} gives everything, the other person grows, and then they outgrow {firstName}. The pattern breaks only when {firstName} chooses partners who nurture {firstName} back.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 2s and 9s. A 2 mirrors {firstName}'s emotional language and creates genuine reciprocity. A 9 shares {firstName}'s devotion to something larger than self. The key in any relationship: {firstName} must stop choosing people who need saving and start choosing people who are already whole.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward empathy, responsibility, and the creation of beauty or harmony. {firstName} is not wired for roles that prioritize competition over collaboration.",
+    "careers": [
+      {
+        "iconKey": "heart",
+        "title": "Healthcare & Healing",
+        "desc": "Nursing, therapy, social work, holistic medicine. Any role where {firstName}'s natural empathy directly alleviates suffering."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Education & Mentoring",
+        "desc": "Teaching, school counseling, life coaching, curriculum design. Fields that allow {firstName} to shape and nurture growth in others."
+      },
+      {
+        "iconKey": "search",
+        "title": "Design & Aesthetics",
+        "desc": "Interior design, landscape architecture, culinary arts, fashion styling. Roles where {firstName}'s eye for harmony creates beautiful, functional spaces."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Community & Nonprofit Leadership",
+        "desc": "Nonprofit management, community organizing, family mediation. {firstName}'s {suName} combined with Life Path 6 creates a natural builder of safe spaces."
+      }
+    ],
+    "pathsToAvoid": "Cutthroat sales environments, roles that punish empathy, workplaces with toxic interpersonal dynamics, and any position where {firstName} becomes the unofficial therapist without compensation. {firstName}'s numbers indicate these environments will erode {firstName}'s health and self-worth within a year.",
+    "element": "Earth",
+    "elementDescription": "Earth is the element of stability, nourishment, and grounded love. It reflects {firstName}'s Life Path 6's deep need to cultivate, protect, and sustain. {firstName} processes the world through feeling and physical presence first, abstraction second. {firstName}'s power increases in gardens, domestic spaces, and during the abundant months of late summer and early autumn.",
+    "powerColors": [
+      {
+        "name": "Rose",
+        "desc": "Unconditional love and emotional healing. Wear during difficult conversations.",
+        "hex": "#F43F5E"
+      },
+      {
+        "name": "Warm Gold",
+        "desc": "Nurturing authority and self-worth. Ideal for moments requiring confidence.",
+        "hex": "#D97706"
+      },
+      {
+        "name": "Forest Green",
+        "desc": "Growth and grounded stability. Use in spaces where you restore yourself.",
+        "hex": "#16A34A"
+      }
+    ],
+    "powerNumbers": [
+      6,
+      15,
+      24,
+      33,
+      42
+    ],
+    "bestCompatibility": "Life Path 2 & 9"
+  },
+  "7": {
+    "name": "The Seeker",
+    "traits": [
+      "Analytical",
+      "Introspective",
+      "Truth-Driven"
+    ],
+    "description": "Life Path 7 is one of the rarest and most misunderstood vibrations. {firstName} is wired for depth, not breadth. While others skim the surface, {firstName} is compelled to understand the mechanics beneath everything: relationships, systems, ideas, and herself. This is not a social path; it's a contemplative one. {firstName}'s greatest breakthroughs come in solitude, and {firstName}'s most important relationship is the one {firstName} has with {firstName}'s own mind.",
+    "strengths": "Deep intuition, analytical precision, independent thinking, spiritual awareness, research mastery",
+    "challenges": "Emotional isolation, overthinking, trust issues, perfectionism, difficulty asking for help",
+    "hiddenTalent": "The ability to see patterns others miss entirely. {firstName}'s subconscious processes information in ways that feel like intuition but are actually hyper-fast analysis.",
+    "professionalTrap": "Accepting roles that value {firstName}'s output but not {firstName}'s process. {firstName} needs space to think deeply; environments that demand constant social performance will drain {firstName} faster than any workload.",
+    "journalPrompts": [
+      "When do you feel most aligned with your purpose — in solitude or in connection?",
+      "What truth have you been avoiding that your inner seeker keeps returning to?",
+      "Describe a moment when your analytical mind solved something your emotions couldn't."
+    ],
+    "famousPeople": [
+      {
+        "name": "Nikola Tesla",
+        "desc": "Visionary inventor who preferred solitude over society"
+      },
+      {
+        "name": "Princess Diana",
+        "desc": "Intuitive empath who saw beneath appearances"
+      },
+      {
+        "name": "Leonardo DiCaprio",
+        "desc": "Deeply private despite public fame"
+      },
+      {
+        "name": "Julia Roberts",
+        "desc": "Quiet intensity beneath a magnetic surface"
+      },
+      {
+        "name": "Stephen Hawking",
+        "desc": "Relentless seeker of universal truth"
+      },
+      {
+        "name": "Eric Clapton",
+        "desc": "Channeled inner depth into transcendent art"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "High",
+        "friendship": "Medium",
+        "family": "Medium",
+        "dynamic": "Pioneer + Seeker: mutual respect for independence"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Deep emotional + intellectual bond; rare harmony"
+      },
+      {
+        "lp": 3,
+        "love": "Medium",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Creative spark meets depth; fun but surface tension"
+      },
+      {
+        "lp": 4,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Structure vs. freedom; family bonds bridge the gap"
+      },
+      {
+        "lp": 5,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Adventure meets mystery; electric but unstable"
+      },
+      {
+        "lp": 6,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "Very High",
+        "dynamic": "Nurturing vs. solitary; strong family foundation"
+      },
+      {
+        "lp": 7,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Mirror energy; deep understanding or total clash"
+      },
+      {
+        "lp": 8,
+        "love": "Medium",
+        "friendship": "Low",
+        "family": "Medium",
+        "dynamic": "Power vs. knowledge; respect but different values"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared depth and purpose; strong spiritual connection"
+      }
+    ],
+    "relationshipPattern": "As a 7, {firstName} attracts people who sense {firstName}'s depth but often misread {firstName}'s need for solitude as rejection. This creates a recurring cycle: deep connection followed by withdrawal followed by confusion. Recognizing this pattern is the first step to breaking it.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 2s and 7s. A 2 offers the emotional safety {firstName} craves but struggles to ask for. Another 7 provides the rare gift of being truly understood. The key in any relationship: {firstName} must communicate {firstName}'s need for space before withdrawing — not after.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward deep thinking, independent work, and the pursuit of truth. {firstName} is not wired for roles that prioritize social performance over substance.",
+    "careers": [
+      {
+        "iconKey": "search",
+        "title": "Research & Analysis",
+        "desc": "Data science, market research, investigative journalism, scientific research. Any role where depth of understanding is rewarded over speed of output."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Technology & Engineering",
+        "desc": "Software architecture, systems design, cybersecurity. Roles that require solving puzzles and building complex systems."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Writing & Academia",
+        "desc": "Technical writing, philosophy, psychology, editorial work. Fields where solitary deep work produces the best outcomes."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Healing & Counseling",
+        "desc": "Psychology, therapy, holistic health. {firstName}'s {suName} combined with Life Path 7 creates a natural healer."
+      }
+    ],
+    "pathsToAvoid": "High-volume sales, customer-facing roles that drain {firstName}'s energy, open-plan offices with constant interruption, and any position where {firstName} is valued for output quantity rather than quality. {firstName}'s numbers indicate these environments will lead to burnout within 18 months.",
+    "element": "Water",
+    "elementDescription": "Water is the element of the subconscious, emotion, and hidden knowledge. It reflects {firstName}'s Life Path 7's natural affinity for diving beneath the surface. {firstName} processes the world through feeling and intuition first, logic second. {firstName}'s power increases near water, in rainy weather, and during winter months.",
+    "powerColors": [
+      {
+        "name": "Violet",
+        "desc": "Spiritual insight and deep thinking. Wear during important decisions.",
+        "hex": "#8B5CF6"
+      },
+      {
+        "name": "Silver",
+        "desc": "Clarity and intuition. Ideal for workspaces and reflection time.",
+        "hex": "#C0C0C0"
+      },
+      {
+        "name": "Sea Green",
+        "desc": "Healing and balance. Use in environments where you recharge.",
+        "hex": "#2DD4BF"
+      }
+    ],
+    "powerNumbers": [
+      7,
+      16,
+      25,
+      34,
+      43
+    ],
+    "bestCompatibility": "Life Path 2 & 7"
+  },
+  "8": {
+    "name": "The Powerhouse",
+    "traits": [
+      "Ambitious",
+      "Authoritative",
+      "Karmic"
+    ],
+    "description": "Life Path 8 is the most misread vibration in numerology — people see ambition but miss the karmic engine beneath it. {firstName} is wired for mastery of the material world, but this is not greed; it is a soul contract with power itself. {firstName} came here to learn that authority without integrity destroys everything it builds. Every financial rise and fall in {firstName}'s life carries a lesson. {firstName}'s greatest strength is the ability to manifest vision into tangible reality. {firstName}'s greatest danger is believing that control equals safety. {firstName} is not here to accumulate — {firstName} is here to steward.",
+    "strengths": "Executive vision, financial intelligence, resilient determination, strategic thinking, natural authority",
+    "challenges": "Workaholism, emotional suppression, power struggles, fear of vulnerability, karmic financial cycles",
+    "hiddenTalent": "The ability to see the power dynamics in any room within seconds. {firstName} instinctively knows who holds influence, who is pretending, and where the real leverage lives — a strategic gift most people never develop.",
+    "professionalTrap": "Equating net worth with self-worth. {firstName} will push past every limit to prove {firstName}'s value through achievement, never realizing that the emptiness driving {firstName} cannot be filled by another zero on a balance sheet.",
+    "journalPrompts": [
+      "What would you pursue if success and failure carried no judgment?",
+      "When was the last time you let someone see you without your armor on?",
+      "Describe the difference between the power you project and the power you actually feel."
+    ],
+    "famousPeople": [
+      {
+        "name": "Nelson Mandela",
+        "desc": "Transformed the karma of an entire nation through disciplined power"
+      },
+      {
+        "name": "Sandra Bullock",
+        "desc": "Quiet authority and resilience through personal and professional storms"
+      },
+      {
+        "name": "Pablo Picasso",
+        "desc": "Dominated an entire art movement through sheer creative force"
+      },
+      {
+        "name": "Halle Berry",
+        "desc": "Broke barriers with tenacity and commanding presence"
+      },
+      {
+        "name": "Jason Statham",
+        "desc": "Physical and mental discipline channeled into relentless career drive"
+      },
+      {
+        "name": "Penélope Cruz",
+        "desc": "Strategic brilliance masked by effortless grace"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "High",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Two leaders; powerful alliance or power struggle — no middle ground"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Strength meets sensitivity; classic balance of power and grace"
+      },
+      {
+        "lp": 3,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Ambition meets playfulness; works when neither dismisses the other"
+      },
+      {
+        "lp": 4,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Empire builders; shared discipline creates unshakeable foundations"
+      },
+      {
+        "lp": 5,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Control meets chaos; respect grows when neither tries to dominate"
+      },
+      {
+        "lp": 6,
+        "love": "High",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Provider meets nurturer; strong partnership with aligned values"
+      },
+      {
+        "lp": 7,
+        "love": "Medium",
+        "friendship": "Low",
+        "family": "Medium",
+        "dynamic": "Material vs. spiritual; mutual respect but different currencies"
+      },
+      {
+        "lp": 8,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Double ambition; extraordinary together or mutually destructive"
+      },
+      {
+        "lp": 9,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Wealth meets philanthropy; powerful when purpose aligns"
+      }
+    ],
+    "relationshipPattern": "As an 8, {firstName} attracts people who admire {firstName}'s strength but then resent the control that comes with it. This creates a recurring cycle: {firstName} builds the structure, the partner feels caged, and {firstName} interprets their departure as betrayal. The pattern breaks when {firstName} learns to lead without gripping.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 2s and 4s. A 2 softens {firstName}'s edges and teaches {firstName} that vulnerability is not weakness. A 4 matches {firstName}'s discipline and builds alongside {firstName} without competing. The key in any relationship: {firstName} must let {firstName}'s partner be an equal, not a subordinate.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward strategic vision, financial acumen, and the ability to build lasting structures of influence. {firstName} is not wired for roles that lack clear pathways to leadership.",
+    "careers": [
+      {
+        "iconKey": "cpu",
+        "title": "Business & Finance",
+        "desc": "Executive leadership, investment banking, venture capital, corporate strategy. Roles where {firstName}'s natural authority and financial instinct create measurable impact."
+      },
+      {
+        "iconKey": "search",
+        "title": "Law & Governance",
+        "desc": "Corporate law, political leadership, regulatory consulting, judicial roles. Fields that demand strategic thinking and command of complex systems."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Real Estate & Development",
+        "desc": "Commercial development, property investment, urban planning. Industries where vision becomes physical reality and wealth is built through tangible assets."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Philanthropy & Legacy Building",
+        "desc": "Foundation leadership, impact investing, mentorship programs. {firstName}'s {suName} combined with Life Path 8 creates a natural steward of resources for collective good."
+      }
+    ],
+    "pathsToAvoid": "Subordinate roles with no autonomy, creative fields without clear metrics of success, environments where politics override merit, and any position where {firstName} answers to leaders {firstName} does not respect. {firstName}'s numbers indicate these environments will provoke destructive power struggles within months.",
+    "element": "Earth",
+    "elementDescription": "Earth is the element of structure, material mastery, and enduring power. It reflects {firstName}'s Life Path 8's drive to build empires that outlast {firstName}. {firstName} processes the world through strategy and results first, sentiment second. {firstName}'s power increases in boardrooms, historic buildings, and during the disciplined months of late autumn and winter.",
+    "powerColors": [
+      {
+        "name": "Black",
+        "desc": "Authority and protection. Wear when commanding a room or negotiating.",
+        "hex": "#1C1917"
+      },
+      {
+        "name": "Deep Burgundy",
+        "desc": "Wealth consciousness and karmic power. Ideal for high-stakes moments.",
+        "hex": "#7F1D1D"
+      },
+      {
+        "name": "Champagne Gold",
+        "desc": "Abundance and refined success. Use in spaces where you strategize and build.",
+        "hex": "#D4AF37"
+      }
+    ],
+    "powerNumbers": [
+      8,
+      17,
+      26,
+      35,
+      44
+    ],
+    "bestCompatibility": "Life Path 2 & 4"
+  },
+  "9": {
+    "name": "The Humanitarian",
+    "traits": [
+      "Compassionate",
+      "Wise",
+      "Selfless"
+    ],
+    "description": "Life Path 9 is the oldest soul in numerology — the number of completion, wisdom, and universal love. {firstName} is wired to see the world not as it is but as it could be. Where others focus on personal gain, {firstName} is haunted by a larger question: what did {firstName} come here to give? This is both a gift and a burden. {firstName} absorbs the pain of others as though it were {firstName}'s own. {firstName}'s empathy is not selective — it extends to strangers, to causes, to the collective wound. {firstName}'s deepest struggle is learning that {firstName} cannot pour from an empty vessel.",
+    "strengths": "Universal compassion, creative wisdom, magnetic idealism, emotional resilience, transformative vision",
+    "challenges": "Emotional martyrdom, difficulty with personal boundaries, attachment to suffering, disillusionment, fear of incompleteness",
+    "hiddenTalent": "The ability to transmute personal pain into something that heals others. {firstName}'s suffering is never wasted — every wound becomes a teaching, every loss becomes a lantern for someone still lost in the same darkness.",
+    "professionalTrap": "Giving {firstName}'s gifts away for free because charging for compassion feels wrong. {firstName} will burn out serving causes that deplete {firstName} while the people {firstName} helps move on without looking back.",
+    "journalPrompts": [
+      "What would it mean to complete something in your life — and what are you afraid of finishing?",
+      "Who taught you that your suffering makes you more worthy of love?",
+      "Describe the version of the world you are quietly working to build."
+    ],
+    "famousPeople": [
+      {
+        "name": "Mahatma Gandhi",
+        "desc": "Devoted an entire life to the liberation of others"
+      },
+      {
+        "name": "Mother Teresa",
+        "desc": "Embodied universal compassion as a life's singular mission"
+      },
+      {
+        "name": "Bob Marley",
+        "desc": "Transformed personal struggle into anthems of collective healing"
+      },
+      {
+        "name": "Jimi Hendrix",
+        "desc": "Channeled otherworldly vision into art that transcended boundaries"
+      },
+      {
+        "name": "Dustin Hoffman",
+        "desc": "Deep empathetic range that disappears into every human story"
+      },
+      {
+        "name": "Shirley MacLaine",
+        "desc": "Fearless exploration of spiritual dimensions and past lives"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Selfless meets self-driven; inspiring when ego stays balanced"
+      },
+      {
+        "lp": 2,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Gentle hearts united; deep emotional understanding and care"
+      },
+      {
+        "lp": 3,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Creative visionaries; joy and purpose woven beautifully together"
+      },
+      {
+        "lp": 4,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "Medium",
+        "dynamic": "Idealism vs. pragmatism; respect grows slowly through patience"
+      },
+      {
+        "lp": 5,
+        "love": "High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared worldliness and open hearts; adventurous philosophical bond"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared devotion to love and service; a deeply purposeful union"
+      },
+      {
+        "lp": 7,
+        "love": "High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Spiritual depth meets universal wisdom; profound mutual respect"
+      },
+      {
+        "lp": 8,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Humanitarian vs. empire builder; powerful when vision aligns"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Mirror souls; extraordinary compassion but risk of shared martyrdom"
+      }
+    ],
+    "relationshipPattern": "As a 9, {firstName} attracts people who are drawn to {firstName}'s warmth and wisdom but struggle with {firstName}'s devotion to the world beyond them. This creates a recurring cycle: {firstName} gives deeply, the partner feels secondary to {firstName}'s mission, and {firstName} cannot understand why personal love feels so much smaller than universal love. The pattern breaks when {firstName} allows one person to matter as much as everyone.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 3s and 6s. A 3 brings lightness and creative joy that prevents {firstName} from drowning in the world's sorrow. A 6 shares {firstName}'s devotion and builds a home that becomes a sanctuary for {firstName}'s weary heart. The key in any relationship: {firstName} must stop disappearing into causes and learn to be fully present with the person beside {firstName}.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that reward vision, compassion, and the desire to leave the world better than {firstName} found it. {firstName} is not wired for roles that serve only profit without purpose.",
+    "careers": [
+      {
+        "iconKey": "heart",
+        "title": "Humanitarian & Social Impact",
+        "desc": "International aid, human rights advocacy, nonprofit leadership, environmental activism. Any role where {firstName}'s compassion directly shapes a better world."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Arts & Creative Expression",
+        "desc": "Film, music, fine art, creative writing. Fields where {firstName}'s emotional depth becomes art that moves and transforms audiences."
+      },
+      {
+        "iconKey": "search",
+        "title": "Psychology & Spiritual Guidance",
+        "desc": "Counseling, grief therapy, spiritual direction, philosophical research. Roles that honor {firstName}'s natural wisdom and capacity to hold space for others."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Education & Global Development",
+        "desc": "Curriculum reform, cultural diplomacy, educational technology. {firstName}'s {suName} combined with Life Path 9 creates a natural architect of systems that uplift humanity."
+      }
+    ],
+    "pathsToAvoid": "Purely profit-driven industries without a human element, competitive environments that reward ruthlessness, bureaucratic roles that bury {firstName}'s vision in paperwork, and any position where {firstName} must suppress {firstName}'s idealism to fit in. {firstName}'s numbers indicate these environments will trigger deep existential crisis within the first year.",
+    "element": "Fire",
+    "elementDescription": "Fire is the element of transformation, illumination, and purifying passion. It reflects {firstName}'s Life Path 9's burning desire to light the way for others. {firstName} processes the world through vision and feeling first, practicality second. {firstName}'s power increases near flame, under sunlight, and during the transformative months of late winter as the old cycle prepares to end.",
+    "powerColors": [
+      {
+        "name": "Crimson",
+        "desc": "Passionate purpose and courageous compassion. Wear when advocating for others.",
+        "hex": "#DC2626"
+      },
+      {
+        "name": "Ivory",
+        "desc": "Purity of intention and spiritual completion. Ideal for reflection and closure.",
+        "hex": "#FFFFF0"
+      },
+      {
+        "name": "Deep Amber",
+        "desc": "Wisdom earned through experience. Use in creative and healing spaces.",
+        "hex": "#D97706"
+      }
+    ],
+    "powerNumbers": [
+      9,
+      18,
+      27,
+      36,
+      45
+    ],
+    "bestCompatibility": "Life Path 3 & 6"
+  },
+  "11": {
+    "name": "The Master Intuitive",
+    "traits": [
+      "Visionary",
+      "Hypersensitive",
+      "Spiritually Charged"
+    ],
+    "description": "Life Path 11 is the most spiritually intense vibration in numerology. {firstName} carries a double frequency that amplifies intuition to an almost supernatural degree. This is not a comfortable path; it is a demanding one. {firstName} receives impressions, hunches, and flashes of insight that others cannot access, but the cost is a nervous system that rarely rests. {firstName} is a channel for ideas that feel larger than {firstName}'s own mind. The challenge is learning to trust what {firstName} receives without needing proof first. {firstName}'s greatest power emerges when {firstName} stops filtering and starts transmitting.",
+    "strengths": "Extraordinary intuition, visionary thinking, inspirational presence, spiritual depth, creative brilliance",
+    "challenges": "Chronic anxiety, self-doubt despite obvious gifts, nervous exhaustion, hypersensitivity to environments, fear of own power",
+    "hiddenTalent": "The ability to sense what a room needs before anyone speaks. {firstName}'s nervous system reads emotional frequencies like sonar, making {firstName} a natural healer in any conversation.",
+    "professionalTrap": "Dimming {firstName}'s vision to fit conventional roles. {firstName} will accept practical positions that feel safe but slowly suffocate {firstName}'s intuitive gifts, leading to depression disguised as boredom.",
+    "journalPrompts": [
+      "What recurring insight have you been dismissing because it seems too large for your life?",
+      "When did you last trust your intuition completely — and what happened?",
+      "Describe the difference between your anxiety and your intuition. How do you tell them apart?"
+    ],
+    "famousPeople": [
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "desc": "Channeled transcendent music as if receiving it from elsewhere"
+      },
+      {
+        "name": "Michelle Obama",
+        "desc": "Intuitive leader whose presence shifts the energy of any room"
+      },
+      {
+        "name": "Edgar Allan Poe",
+        "desc": "Hypersensitive artist who translated inner turmoil into genius"
+      },
+      {
+        "name": "Madonna",
+        "desc": "Relentless visionary who reinvented culture through instinct"
+      },
+      {
+        "name": "Hans Christian Andersen",
+        "desc": "Turned spiritual sensitivity into stories that moved the world"
+      },
+      {
+        "name": "Prince",
+        "desc": "Transcendent creative force who channeled pure intuition into art"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "High",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Visionary + Pioneer: powerful if egos don't collide"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Soul-level bond; 2 stabilizes 11's intensity with grace"
+      },
+      {
+        "lp": 3,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "Medium",
+        "dynamic": "Creative fireworks; inspiring but emotionally chaotic"
+      },
+      {
+        "lp": 4,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Grounding meets flight; 4 anchors what 11 downloads"
+      },
+      {
+        "lp": 5,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Low",
+        "dynamic": "Electric attraction; too much nervous energy between them"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Nurturing meets inspiration; deeply healing pairing"
+      },
+      {
+        "lp": 7,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Intuitive meets analytical; spiritual depth on both sides"
+      },
+      {
+        "lp": 8,
+        "love": "Medium",
+        "friendship": "Low",
+        "family": "Medium",
+        "dynamic": "Vision vs. empire; respect exists but values diverge"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "High",
+        "family": "High",
+        "dynamic": "Shared humanitarian frequency; profound mutual understanding"
+      }
+    ],
+    "relationshipPattern": "As an 11, {firstName} forms connections with startling speed and intensity. People are drawn to {firstName}'s energy before {firstName} says a word. But this creates a pattern: others project their ideals onto {firstName}, and {firstName} absorbs their emotions until {firstName} cannot distinguish {firstName}'s own feelings from theirs. Learning energetic boundaries is {firstName}'s most important relationship skill.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 2s and 6s. A 2 mirrors {firstName}'s sensitivity without overwhelming it, creating a rare equilibrium. A 6 provides the emotional sanctuary {firstName}'s nervous system desperately needs. The key in any relationship: {firstName} must stop performing spiritual strength and let {firstName}'s partner witness {firstName}'s vulnerability.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that honor intuition, vision, and the ability to inspire others. {firstName} is not wired for roles that reduce {firstName}'s gifts to spreadsheets and standard procedures.",
+    "careers": [
+      {
+        "iconKey": "heart",
+        "title": "Healing & Intuitive Arts",
+        "desc": "Counseling, energy work, psychology, spiritual guidance. Any role where {firstName}'s ability to sense what others cannot becomes the primary skill."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Creative & Visionary Work",
+        "desc": "Filmmaking, music, writing, artistic direction. Fields where channeling inspiration into form produces work that moves people deeply."
+      },
+      {
+        "iconKey": "search",
+        "title": "Teaching & Mentorship",
+        "desc": "Transformational coaching, workshop facilitation, motivational speaking. Roles where {firstName}'s presence and insight catalyze growth in others."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Innovation & Future Design",
+        "desc": "UX visioning, trend forecasting, emerging technology strategy. {firstName}'s {suName} combined with Life Path 11 creates a natural futurist who sees what others will need before they know it."
+      }
+    ],
+    "pathsToAvoid": "Rigid corporate hierarchies, repetitive data entry, high-pressure sales environments, and any role that punishes sensitivity or rewards emotional suppression. {firstName}'s numbers indicate these environments will trigger anxiety spirals within months, not years.",
+    "element": "Air",
+    "elementDescription": "Air is the element of thought, communication, and higher consciousness. It reflects {firstName}'s Life Path 11's natural affinity for receiving transmissions from beyond the rational mind. {firstName} processes the world through flashes of knowing that arrive like wind — sudden, invisible, and impossible to hold. {firstName}'s power increases at high altitudes, during windstorms, and in the early hours before dawn.",
+    "powerColors": [
+      {
+        "name": "Iridescent White",
+        "desc": "Spiritual clarity and higher-self connection. Wear when you need to trust intuition over logic.",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Lavender",
+        "desc": "Calming the nervous system while keeping channels open. Ideal for bedrooms and meditation spaces.",
+        "hex": "#C4B5E0"
+      },
+      {
+        "name": "Pale Gold",
+        "desc": "Illumination and divine confidence. Use before public speaking or visionary work.",
+        "hex": "#F0D77B"
+      }
+    ],
+    "powerNumbers": [
+      11,
+      20,
+      29,
+      38,
+      47
+    ],
+    "bestCompatibility": "Life Path 2 & 6"
+  },
+  "22": {
+    "name": "The Master Builder",
+    "traits": [
+      "Visionary",
+      "Disciplined",
+      "Legacy-Driven"
+    ],
+    "description": "Life Path 22 is the most powerful vibration in applied numerology. {firstName} does not simply dream — {firstName} builds. Where others see abstract potential, {firstName} sees blueprints, timelines, and structural integrity. This path demands that {firstName} marry enormous vision with relentless execution, and the tension between those two forces defines {firstName}'s life. {firstName} is here to create something that outlasts {firstName}. The pressure is immense because {firstName} can sense the scale of what {firstName} is capable of, and anything less feels like betrayal. {firstName}'s legacy begins when {firstName} stops planning and starts laying foundations.",
+    "strengths": "Visionary pragmatism, extraordinary discipline, systems thinking, organizational genius, the ability to manifest at scale",
+    "challenges": "Crushing self-imposed pressure, workaholism, controlling tendencies, difficulty delegating, paralysis from the gap between vision and reality",
+    "hiddenTalent": "The ability to see the completed structure inside raw chaos. {firstName}'s mind assembles systems the way architects see buildings — whole and finished — before a single piece is in place.",
+    "professionalTrap": "Building someone else's empire instead of {firstName}'s own. {firstName} will pour {firstName}'s Master Builder energy into another person's vision and wake up years later wondering where {firstName}'s own blueprint went.",
+    "journalPrompts": [
+      "What would you build if failure were literally impossible — and why haven't you started?",
+      "Where in your life are you overcontrolling the process instead of trusting the foundation you already laid?",
+      "Describe the legacy you want to leave. Who benefits from it a hundred years from now?"
+    ],
+    "famousPeople": [
+      {
+        "name": "Paul McCartney",
+        "desc": "Built a musical legacy that reshaped global culture permanently"
+      },
+      {
+        "name": "Oprah Winfrey",
+        "desc": "Turned personal vision into an empire that elevated millions"
+      },
+      {
+        "name": "the Dalai Lama",
+        "desc": "Constructed a spiritual framework that transcends borders"
+      },
+      {
+        "name": "Leslie Nielsen",
+        "desc": "Built an enduring comedic legacy through disciplined reinvention"
+      },
+      {
+        "name": "Demi Moore",
+        "desc": "Broke structural barriers for women in Hollywood through sheer force of will"
+      },
+      {
+        "name": "Sir Richard Branson",
+        "desc": "Serial builder who turned audacious visions into functioning enterprises"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "High",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Builder + Pioneer: unstoppable partnership if leadership is shared"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Architect meets diplomat; 2 softens 22's relentless drive"
+      },
+      {
+        "lp": 3,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Creative joy meets grand plans; inspiring but mismatched pacing"
+      },
+      {
+        "lp": 4,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Foundation meets skyscraper; the most structurally sound pairing"
+      },
+      {
+        "lp": 5,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "Low",
+        "dynamic": "Freedom vs. structure; fundamentally different operating systems"
+      },
+      {
+        "lp": 6,
+        "love": "High",
+        "friendship": "High",
+        "family": "Very High",
+        "dynamic": "Builder meets nurturer; creates enduring family architecture"
+      },
+      {
+        "lp": 7,
+        "love": "Medium",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Depth meets scale; mutual respect but different worlds"
+      },
+      {
+        "lp": 8,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Power couple energy; empire-building on every level"
+      },
+      {
+        "lp": 9,
+        "love": "High",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Legacy meets humanity; powerful when vision aligns with service"
+      }
+    ],
+    "relationshipPattern": "As a 22, {firstName} approaches relationships the way {firstName} approaches everything — with a blueprint. {firstName} unconsciously evaluates partners for structural compatibility: Can this person handle {firstName}'s intensity? Will they support the vision? This creates a pattern where {firstName} builds relationships like projects and forgets that people need warmth, not just reliability.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 4s and 8s. A 4 matches {firstName}'s need for structure and shares {firstName}'s respect for hard work, creating a partnership built on bedrock. An 8 meets {firstName} at the level of ambition and power, making them true equals. The key in any relationship: {firstName} must learn that love is not a project — it cannot be optimized, only experienced.",
+    "careerIntro": "{firstName}'s numerological profile points to careers that demand large-scale vision, structural thinking, and the stamina to see massive projects through to completion. {firstName} is not wired for roles that lack scope or lasting impact.",
+    "careers": [
+      {
+        "iconKey": "cpu",
+        "title": "Architecture & Engineering",
+        "desc": "Civil engineering, urban planning, software architecture, infrastructure design. Any role where building systems that serve thousands or millions is the mandate."
+      },
+      {
+        "iconKey": "search",
+        "title": "Business & Enterprise",
+        "desc": "Founding companies, organizational strategy, venture building, operations leadership. Fields where {firstName}'s ability to see the whole structure creates compounding value."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Policy & Institution Design",
+        "desc": "Government, nonprofit leadership, educational system reform, international development. Roles where {firstName} can build frameworks that outlast any single administration."
+      },
+      {
+        "iconKey": "heart",
+        "title": "Philanthropy & Legacy Work",
+        "desc": "Foundation building, social enterprise, community infrastructure, endowment creation. {firstName}'s {suName} combined with Life Path 22 creates a natural institution-builder whose work serves generations."
+      }
+    ],
+    "pathsToAvoid": "Short-term contract work, roles with no growth trajectory, positions where {firstName} executes someone else's small-scale vision, and any environment that values speed over structural integrity. {firstName}'s numbers indicate these roles will create a deep existential frustration that no salary can compensate.",
+    "element": "Earth",
+    "elementDescription": "Earth is the element of foundation, permanence, and material mastery. It reflects {firstName}'s Life Path 22's natural affinity for turning the invisible into the tangible. {firstName} processes the world through structure and solidity — {firstName} needs to touch, build, and see results to feel alive. {firstName}'s power increases in mountains, dense forests, and anywhere {firstName} can feel the weight of the ground beneath {firstName}'s feet.",
+    "powerColors": [
+      {
+        "name": "Deep Bronze",
+        "desc": "Authority and enduring strength. Wear during negotiations and high-stakes meetings.",
+        "hex": "#A0722D"
+      },
+      {
+        "name": "Forest Green",
+        "desc": "Growth rooted in stability. Ideal for workspaces where long-term projects take shape.",
+        "hex": "#228B22"
+      },
+      {
+        "name": "Charcoal",
+        "desc": "Structural power and quiet command. Use when you need to lead without performing.",
+        "hex": "#36454F"
+      }
+    ],
+    "powerNumbers": [
+      22,
+      31,
+      40,
+      49,
+      58
+    ],
+    "bestCompatibility": "Life Path 4 & 8"
+  },
+  "33": {
+    "name": "The Master Teacher",
+    "traits": [
+      "Compassionate",
+      "Self-Sacrificing",
+      "Spiritually Evolved"
+    ],
+    "description": "Life Path 33 is the rarest and most spiritually demanding vibration in numerology. {firstName} carries the double weight of unconditional love and the compulsion to uplift everyone {firstName} encounters. This is not a path of personal ambition; it is a path of service so deep it can consume {firstName} entirely. {firstName} feels the suffering of others as if it were {firstName}'s own, and {firstName}'s instinct is always to heal before being asked. The danger is martyrdom. {firstName}'s life lesson is learning that {firstName} cannot pour from an empty vessel. {firstName}'s greatest teaching begins when {firstName} finally includes {firstName} in the circle of those worth saving.",
+    "strengths": "Unconditional compassion, healing presence, spiritual wisdom, inspirational teaching, devotional love",
+    "challenges": "Martyrdom, emotional depletion, savior complex, neglecting personal needs, attracting those who exploit generosity",
+    "hiddenTalent": "The ability to make anyone feel truly seen in {firstName}'s presence. {firstName}'s energy field creates a space of such safety that people reveal truths they have never spoken aloud.",
+    "professionalTrap": "Giving so completely to {firstName}'s work that {firstName} has nothing left for {firstName}'s own life. {firstName} will call it purpose, but {firstName}'s body will call it burnout — and the body always wins.",
+    "journalPrompts": [
+      "Who taught you that your worth is measured by how much you give — and is that belief still serving you?",
+      "What would your life look like if you gave yourself the same compassion you offer everyone else?",
+      "Describe a time when saying no to someone else was the most loving thing you could have done for yourself."
+    ],
+    "famousPeople": [
+      {
+        "name": "Albert Einstein",
+        "desc": "Devoted his genius to uplifting humanity's understanding of the universe"
+      },
+      {
+        "name": "Francis Ford Coppola",
+        "desc": "Taught generations through stories that illuminated the human condition"
+      },
+      {
+        "name": "Sinead O'Connor",
+        "desc": "Sacrificed fame to speak painful truths others refused to voice"
+      },
+      {
+        "name": "Meryl Streep",
+        "desc": "Channeled radical empathy into performances that teach us about ourselves"
+      },
+      {
+        "name": "Robert De Niro",
+        "desc": "Devoted a lifetime to revealing hidden depths of the human experience"
+      },
+      {
+        "name": "Fred Rogers",
+        "desc": "Embodied unconditional love as a daily practice that transformed children's lives"
+      }
+    ],
+    "relationshipMatrix": [
+      {
+        "lp": 1,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Teacher meets warrior; works when 1 lets 33 lead with love"
+      },
+      {
+        "lp": 2,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Pure devotion meets pure sensitivity; deeply nurturing bond"
+      },
+      {
+        "lp": 3,
+        "love": "High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Joy meets wisdom; 3 reminds 33 that lightness is sacred too"
+      },
+      {
+        "lp": 4,
+        "love": "Medium",
+        "friendship": "Medium",
+        "family": "High",
+        "dynamic": "Structure grounds the healer; steady but can feel restrictive"
+      },
+      {
+        "lp": 5,
+        "love": "Low",
+        "friendship": "Medium",
+        "family": "Low",
+        "dynamic": "Freedom vs. devotion; 5 resists the depth 33 requires"
+      },
+      {
+        "lp": 6,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "Very High",
+        "dynamic": "Healer meets healer; the most compassionate pairing in numerology"
+      },
+      {
+        "lp": 7,
+        "love": "High",
+        "friendship": "High",
+        "family": "Medium",
+        "dynamic": "Spiritual depth on both sides; powerful if 7 opens emotionally"
+      },
+      {
+        "lp": 8,
+        "love": "Medium",
+        "friendship": "Low",
+        "family": "Medium",
+        "dynamic": "Service vs. power; fundamentally different definitions of success"
+      },
+      {
+        "lp": 9,
+        "love": "Very High",
+        "friendship": "Very High",
+        "family": "High",
+        "dynamic": "Humanitarian soulmates; shared mission to serve something greater"
+      }
+    ],
+    "relationshipPattern": "As a 33, {firstName} loves so deeply that {firstName} often forgets to check whether it is reciprocated. {firstName} gives first, gives more, and gives again — then wonders why {firstName} feels hollow. This creates a pattern where {firstName} attracts people who need healing rather than people who offer partnership. Breaking this pattern requires {firstName} to believe that {firstName} deserves to receive, not just to give.",
+    "idealPartner": "The numbers suggest {firstName}'s deepest connections form with Life Path 6s and 9s. A 6 matches {firstName}'s devotional nature and will actively care for {firstName} in return, breaking the cycle of one-directional giving. A 9 shares {firstName}'s humanitarian frequency and understands the weight of living for something larger than oneself. The key in any relationship: {firstName} must choose partners who see {firstName} as a person to love — not a saint to lean on.",
+    "careerIntro": "{firstName}'s numerological profile points to careers rooted in service, healing, and the elevation of others. {firstName} is not wired for roles that prioritize personal gain over collective impact.",
+    "careers": [
+      {
+        "iconKey": "heart",
+        "title": "Healing & Therapeutic Arts",
+        "desc": "Counseling, social work, holistic medicine, trauma therapy. Any role where {firstName}'s capacity for unconditional compassion is the primary instrument of change."
+      },
+      {
+        "iconKey": "penLine",
+        "title": "Teaching & Spiritual Guidance",
+        "desc": "Education, ministry, life coaching, philosophical writing. Fields where transmitting wisdom transforms lives across generations."
+      },
+      {
+        "iconKey": "search",
+        "title": "Nonprofit & Humanitarian Work",
+        "desc": "Human rights advocacy, disaster relief, community organizing, international aid. Roles where {firstName}'s willingness to serve is matched by meaningful systemic impact."
+      },
+      {
+        "iconKey": "cpu",
+        "title": "Creative Healing & Media",
+        "desc": "Documentary filmmaking, therapeutic music, art therapy, wellness platform design. {firstName}'s {suName} combined with Life Path 33 creates a natural conduit for healing through creative expression at scale."
+      }
+    ],
+    "pathsToAvoid": "Cutthroat corporate environments, roles that reward manipulation, any position where empathy is treated as weakness, and solitary work that disconnects {firstName} from the people {firstName} is meant to serve. {firstName}'s numbers indicate these environments will trigger a spiritual crisis that no achievement can resolve.",
+    "element": "Fire",
+    "elementDescription": "Fire is the element of transformation, passion, and divine love. It reflects {firstName}'s Life Path 33's natural affinity for burning away suffering and illuminating the path for others. {firstName} processes the world through the heart first — everything passes through love before it reaches logic. {firstName}'s power increases near candlelight, during summer solstice, and in any space where people gather to heal.",
+    "powerColors": [
+      {
+        "name": "Rose Gold",
+        "desc": "Unconditional love and divine compassion. Wear when teaching or counseling others.",
+        "hex": "#E8A0BF"
+      },
+      {
+        "name": "Soft Amber",
+        "desc": "Warmth without depletion. Ideal for personal spaces where you recharge.",
+        "hex": "#FFBF00"
+      },
+      {
+        "name": "Sacred White",
+        "desc": "Spiritual purity and protection. Use during moments of service to shield your own energy.",
+        "hex": "#FFFFF0"
+      }
+    ],
+    "powerNumbers": [
+      33,
+      42,
+      51,
+      60,
+      69
+    ],
+    "bestCompatibility": "Life Path 6 & 9"
+  }
+}
